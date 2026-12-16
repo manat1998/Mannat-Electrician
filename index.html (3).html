@@ -1,0 +1,1841 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mannat Electrician | Safdarjung, Delhi (110029) — Owner: Gurbhej Singh</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        /* =========================================
+           CSS Variables & Reset
+           ========================================= */
+        :root {
+            --primary: #0B1120;         /* Deep Midnight Navy */
+            --primary-soft: #1E293B;    /* Slate Navy */
+            --accent: #F59E0B;          /* Electric Amber */
+            --accent-bright: #FBBF24;
+            --accent-dark: #D97706;
+            --bg-light: #F8FAFC;
+            --bg-white: #FFFFFF;
+            --text-main: #0F172A;
+            --text-muted: #475569;
+            --border: #E2E8F0;
+            --success: #10B981;
+            --success-bg: #ECFDF5;
+            --danger: #EF4444;
+            --danger-bg: #FEF2F2;
+            --radius: 12px;
+            --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.06);
+            --shadow-md: 0 12px 32px rgba(15, 23, 42, 0.1);
+            --transition: all 0.25s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            color: var(--text-main);
+            background-color: var(--bg-white);
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .container {
+            width: 92%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section {
+            padding: 80px 0;
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 720px;
+            margin: 0 auto 48px;
+        }
+
+        .section-badge {
+            display: inline-block;
+            background: rgba(245, 158, 11, 0.15);
+            color: var(--accent-dark);
+            font-weight: 800;
+            font-size: 0.78rem;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            padding: 6px 14px;
+            border-radius: 50px;
+            margin-bottom: 12px;
+        }
+
+        .section-title {
+            font-size: 2.25rem;
+            font-weight: 800;
+            color: var(--primary);
+            line-height: 1.2;
+            margin-bottom: 12px;
+        }
+
+        .section-subtitle {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 14px 26px;
+            border-radius: 10px;
+            font-weight: 800;
+            font-size: 0.98rem;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .btn-cta-hero {
+            background: linear-gradient(135deg, var(--accent-bright) 0%, var(--accent) 100%);
+            color: var(--primary);
+            padding: 16px 32px;
+            font-size: 1.05rem;
+            letter-spacing: 0.4px;
+            box-shadow: 0 8px 25px rgba(245, 158, 11, 0.4);
+        }
+
+        .btn-cta-hero:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(245, 158, 11, 0.55);
+        }
+
+        .btn-primary {
+            background-color: var(--accent);
+            color: var(--primary);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-bright);
+            transform: translateY(-2px);
+        }
+
+        .btn-dark {
+            background-color: var(--primary);
+            color: #FFFFFF;
+        }
+
+        .btn-dark:hover {
+            background-color: var(--primary-soft);
+            transform: translateY(-2px);
+        }
+
+        /* =========================================
+           Top Exclusive Announcement Strip
+           ========================================= */
+        .top-announcement {
+            background-color: var(--accent);
+            color: var(--primary);
+            text-align: center;
+            padding: 9px 16px;
+            font-size: 0.88rem;
+            font-weight: 700;
+        }
+
+        /* =========================================
+           Header & Navigation
+           ========================================= */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.97);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border);
+            transition: var(--transition);
+        }
+
+        header.scrolled {
+            box-shadow: var(--shadow-sm);
+        }
+
+        .nav-wrap {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 76px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 800;
+            font-size: 1.3rem;
+            color: var(--primary);
+            white-space: nowrap;
+        }
+
+        .logo-mark {
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            background: var(--primary);
+            color: var(--accent);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 22px;
+        }
+
+        .nav-links a {
+            font-size: 0.92rem;
+            font-weight: 600;
+            color: var(--text-main);
+            white-space: nowrap;
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--accent-dark);
+        }
+
+        .nav-call {
+            background: var(--primary);
+            color: #fff !important;
+            padding: 10px 16px;
+            border-radius: 8px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .nav-call:hover {
+            background: var(--accent) !important;
+            color: var(--primary) !important;
+        }
+
+        .menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            color: var(--primary);
+            padding: 6px;
+        }
+
+        /* =========================================
+           Hero Section + Exclusive Area Checker
+           ========================================= */
+        .hero {
+            background: linear-gradient(135deg, var(--primary) 0%, #172554 100%);
+            color: #FFFFFF;
+            padding: 72px 0 85px;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.15fr 0.85fr;
+            gap: 48px;
+            align-items: center;
+        }
+
+        .exclusive-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(245, 158, 11, 0.16);
+            border: 1px solid rgba(245, 158, 11, 0.45);
+            color: var(--accent-bright);
+            font-size: 0.86rem;
+            font-weight: 700;
+            padding: 7px 15px;
+            border-radius: 50px;
+            margin-bottom: 18px;
+        }
+
+        .hero h1 {
+            font-size: 2.85rem;
+            font-weight: 800;
+            line-height: 1.15;
+            margin-bottom: 16px;
+        }
+
+        .hero h1 span {
+            color: var(--accent);
+        }
+
+        .hero-lead {
+            color: #CBD5E1;
+            font-size: 1.08rem;
+            margin-bottom: 28px;
+            max-width: 580px;
+        }
+
+        .hero-cta-box {
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            border-radius: 14px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 14px;
+            max-width: 540px;
+        }
+
+        .cta-btn-row {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 14px;
+            width: 100%;
+        }
+
+        .advance-option-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(16, 185, 129, 0.16);
+            border: 1px solid rgba(16, 185, 129, 0.4);
+            color: #6EE7B7;
+            padding: 8px 14px;
+            border-radius: 8px;
+            font-size: 0.88rem;
+            font-weight: 700;
+        }
+
+        /* Quick PIN Code / Locality Card */
+        .pin-card {
+            background: var(--bg-white);
+            color: var(--text-main);
+            padding: 32px;
+            border-radius: 16px;
+            box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+            border-top: 5px solid var(--accent);
+        }
+
+        .pin-card h2 {
+            font-size: 1.35rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: 6px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .pin-card p {
+            font-size: 0.92rem;
+            color: var(--text-muted);
+            margin-bottom: 16px;
+        }
+
+        .pin-form {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 14px;
+        }
+
+        .pin-form input {
+            flex: 1;
+            padding: 12px 14px;
+            border: 2px solid var(--border);
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 0.95rem;
+        }
+
+        .pin-form input:focus {
+            outline: none;
+            border-color: var(--accent);
+        }
+
+        .pin-result {
+            display: none;
+            padding: 14px;
+            border-radius: 10px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-top: 12px;
+        }
+
+        .pin-result.valid {
+            display: block;
+            background: var(--success-bg);
+            color: #065F46;
+            border: 1px solid #A7F3D0;
+        }
+
+        .pin-result.invalid {
+            display: block;
+            background: var(--danger-bg);
+            color: #991B1B;
+            border: 1px solid #FECACA;
+        }
+
+        .exclusive-facts {
+            margin-top: 18px;
+            padding-top: 16px;
+            border-top: 1px solid var(--border);
+            display: grid;
+            gap: 10px;
+            font-size: 0.88rem;
+            color: var(--text-muted);
+        }
+
+        .exclusive-facts div {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        /* =========================================
+           Detailed Residential & Commercial Services
+           ========================================= */
+        .services-section {
+            background-color: var(--bg-light);
+        }
+
+        .service-block {
+            margin-bottom: 56px;
+        }
+
+        .service-block:last-child {
+            margin-bottom: 0;
+        }
+
+        .category-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            padding-bottom: 16px;
+            margin-bottom: 26px;
+            border-bottom: 2px solid var(--border);
+        }
+
+        .category-title {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .category-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 10px;
+            background: var(--primary);
+            color: var(--accent);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .category-title h3 {
+            font-size: 1.6rem;
+            font-weight: 800;
+            color: var(--primary);
+        }
+
+        .category-pill {
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--accent-dark);
+            background: rgba(245, 158, 11, 0.14);
+            padding: 6px 14px;
+            border-radius: 50px;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .service-card {
+            background: var(--bg-white);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 28px 24px;
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .service-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--accent);
+            box-shadow: var(--shadow-md);
+        }
+
+        .service-card h4 {
+            font-size: 1.14rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 9px;
+        }
+
+        .service-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: var(--accent);
+            flex-shrink: 0;
+        }
+
+        .service-card > p {
+            color: var(--text-muted);
+            font-size: 0.92rem;
+            margin-bottom: 14px;
+        }
+
+        .service-breakdown {
+            margin-top: auto;
+            padding-top: 12px;
+            border-top: 1px dashed var(--border);
+        }
+
+        .service-breakdown li {
+            font-size: 0.86rem;
+            color: var(--text-main);
+            font-weight: 500;
+            margin-bottom: 6px;
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+        }
+
+        .service-breakdown li:last-child {
+            margin-bottom: 0;
+        }
+
+        .service-breakdown li::before {
+            content: "✓";
+            color: var(--accent-dark);
+            font-weight: 800;
+        }
+
+        /* =========================================
+           Transparent Pricing Section (Directly Below Services)
+           ========================================= */
+        .pricing-section {
+            background: #FFFBEB;
+            border-top: 2px solid #FDE68A;
+            border-bottom: 2px solid #FDE68A;
+            padding: 80px 0;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            margin-bottom: 32px;
+        }
+
+        .price-card {
+            background: var(--bg-white);
+            border: 2px solid #FDE68A;
+            border-radius: 14px;
+            padding: 32px 26px;
+            text-align: center;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+        }
+
+        .price-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--accent);
+            box-shadow: var(--shadow-md);
+        }
+
+        .price-icon {
+            width: 58px;
+            height: 58px;
+            margin: 0 auto 16px;
+            border-radius: 14px;
+            background: var(--primary);
+            color: var(--accent);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .price-amount {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--accent-dark);
+            margin-bottom: 6px;
+        }
+
+        .price-card h3 {
+            font-size: 1.15rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+
+        .price-card p {
+            color: var(--text-muted);
+            font-size: 0.93rem;
+        }
+
+        /* Transparent Rate Breakdown Table */
+        .pricing-table-wrap {
+            background: var(--bg-white);
+            border: 1px solid #FDE68A;
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            margin-bottom: 34px;
+        }
+
+        .pricing-table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+        }
+
+        .pricing-table th {
+            background: var(--primary);
+            color: #FFFFFF;
+            padding: 15px 22px;
+            font-size: 0.92rem;
+            font-weight: 700;
+        }
+
+        .pricing-table td {
+            padding: 15px 22px;
+            border-bottom: 1px solid var(--border);
+            font-size: 0.94rem;
+            color: var(--text-main);
+        }
+
+        .pricing-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .pricing-table .rate-val {
+            font-weight: 800;
+            color: var(--primary);
+            white-space: nowrap;
+        }
+
+        /* Prominent CTA Banner inside Pricing */
+        .pricing-cta-banner {
+            background: var(--primary);
+            color: #FFFFFF;
+            border-radius: 16px;
+            padding: 32px 36px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+        }
+
+        .pricing-cta-info h3 {
+            font-size: 1.45rem;
+            font-weight: 800;
+            color: var(--accent-bright);
+            margin-bottom: 6px;
+        }
+
+        .pricing-cta-info p {
+            color: #CBD5E1;
+            font-size: 0.96rem;
+        }
+
+        .pricing-cta-actions {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 14px;
+        }
+
+        /* =========================================
+           Exclusive Service Area Section (Safdarjung, 110029)
+           ========================================= */
+        .exclusive-area-section {
+            background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+            color: #FFFFFF;
+            padding: 75px 0;
+        }
+
+        .area-card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(245, 158, 11, 0.35);
+            border-radius: 18px;
+            padding: 44px 36px;
+            text-align: center;
+            max-width: 880px;
+            margin: 0 auto;
+        }
+
+        .area-pin-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--accent);
+            color: var(--primary);
+            font-weight: 800;
+            font-size: 0.9rem;
+            padding: 8px 18px;
+            border-radius: 50px;
+            margin-bottom: 18px;
+        }
+
+        .area-card h2 {
+            font-size: 2.1rem;
+            font-weight: 800;
+            margin-bottom: 14px;
+        }
+
+        .area-card h2 span {
+            color: var(--accent-bright);
+        }
+
+        .area-card p {
+            color: #CBD5E1;
+            font-size: 1.05rem;
+            max-width: 680px;
+            margin: 0 auto 26px;
+        }
+
+        .safdarjung-tags {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+        }
+
+        .safdarjung-tag {
+            background: rgba(255, 255, 255, 0.09);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            padding: 9px 18px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: #F8FAFC;
+        }
+
+        /* =========================================
+           Owner Profile (Gurbhej Singh)
+           ========================================= */
+        .profile-card {
+            background: var(--bg-white);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            box-shadow: var(--shadow-md);
+            display: grid;
+            grid-template-columns: 330px 1fr;
+            overflow: hidden;
+        }
+
+        .profile-left {
+            background: linear-gradient(160deg, var(--primary) 0%, #1E293B 100%);
+            color: #FFFFFF;
+            padding: 45px 30px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .profile-avatar {
+            width: 122px;
+            height: 122px;
+            border-radius: 50%;
+            background: var(--accent);
+            color: var(--primary);
+            font-size: 2.5rem;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 18px;
+            border: 5px solid rgba(255, 255, 255, 0.16);
+        }
+
+        .profile-left h3 {
+            font-size: 1.55rem;
+            font-weight: 800;
+            margin-bottom: 4px;
+        }
+
+        .profile-left .role {
+            color: var(--accent-bright);
+            font-size: 0.92rem;
+            font-weight: 600;
+        }
+
+        .profile-right {
+            padding: 46px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .profile-right h2 {
+            font-size: 1.9rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: 14px;
+        }
+
+        .profile-right p {
+            color: var(--text-muted);
+            font-size: 1.02rem;
+            margin-bottom: 24px;
+        }
+
+        .profile-actions {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 18px;
+            padding-top: 22px;
+            border-top: 1px solid var(--border);
+        }
+
+        .phone-box {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .phone-icon {
+            width: 46px;
+            height: 46px;
+            border-radius: 50%;
+            background: rgba(245, 158, 11, 0.15);
+            color: var(--accent-dark);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .phone-box span {
+            display: block;
+            font-size: 0.78rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--text-muted);
+        }
+
+        .phone-box a {
+            font-size: 1.28rem;
+            font-weight: 800;
+            color: var(--primary);
+        }
+
+        /* =========================================
+           Booking & Contact Form
+           ========================================= */
+        .booking-section {
+            background: var(--bg-light);
+        }
+
+        .booking-grid {
+            display: grid;
+            grid-template-columns: 0.9fr 1.3fr;
+            gap: 36px;
+            align-items: start;
+        }
+
+        .booking-info {
+            background: var(--primary);
+            color: #FFFFFF;
+            padding: 36px;
+            border-radius: 16px;
+        }
+
+        .booking-info h3 {
+            font-size: 1.45rem;
+            color: var(--accent);
+            margin-bottom: 10px;
+        }
+
+        .booking-info > p {
+            color: #CBD5E1;
+            font-size: 0.94rem;
+            margin-bottom: 24px;
+        }
+
+        .booking-rules-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 18px;
+            font-size: 0.94rem;
+            color: #E2E8F0;
+        }
+
+        .booking-rules-list li strong {
+            color: #FFFFFF;
+            display: block;
+        }
+
+        .booking-form-card {
+            background: var(--bg-white);
+            padding: 36px;
+            border-radius: 16px;
+            border: 1px solid var(--border);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px;
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.88rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 6px;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 14px;
+            border: 1px solid #CBD5E1;
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 0.94rem;
+            color: var(--text-main);
+            transition: var(--transition);
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.16);
+        }
+
+        .form-hint {
+            display: block;
+            margin-top: 5px;
+            font-size: 0.79rem;
+            color: var(--text-muted);
+        }
+
+        .advance-booking-box {
+            background: #FFFBEB;
+            border: 1px solid #FDE68A;
+            border-radius: 10px;
+            padding: 14px 16px;
+            margin-bottom: 18px;
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            font-size: 0.9rem;
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        .advance-booking-box input {
+            margin-top: 4px;
+            width: 17px;
+            height: 17px;
+            accent-color: var(--accent-dark);
+            flex-shrink: 0;
+        }
+
+        .form-feedback {
+            display: none;
+            margin-top: 16px;
+            padding: 14px 16px;
+            border-radius: 10px;
+            font-size: 0.94rem;
+            font-weight: 600;
+        }
+
+        .form-feedback.success {
+            display: block;
+            background: var(--success-bg);
+            color: #065F46;
+            border: 1px solid #A7F3D0;
+        }
+
+        .form-feedback.error {
+            display: block;
+            background: var(--danger-bg);
+            color: #991B1B;
+            border: 1px solid #FECACA;
+        }
+
+        /* =========================================
+           Footer
+           ========================================= */
+        footer {
+            background: var(--primary);
+            color: #94A3B8;
+            padding: 40px 0 24px;
+        }
+
+        .footer-top {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            padding-bottom: 24px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .footer-brand {
+            color: #FFFFFF;
+            font-weight: 800;
+            font-size: 1.2rem;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 22px;
+            font-size: 0.9rem;
+        }
+
+        .footer-links a:hover {
+            color: var(--accent);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            font-size: 0.85rem;
+        }
+
+        /* =========================================
+           Responsive Media Queries
+           ========================================= */
+        @media (max-width: 1024px) {
+            .menu-btn {
+                display: block;
+            }
+
+            .nav-links {
+                position: absolute;
+                top: 76px;
+                left: 0;
+                width: 100%;
+                background: var(--bg-white);
+                flex-direction: column;
+                padding: 24px;
+                gap: 18px;
+                border-bottom: 1px solid var(--border);
+                box-shadow: var(--shadow-md);
+                display: none;
+            }
+
+            .nav-links.open {
+                display: flex;
+            }
+
+            .hero-grid,
+            .profile-card,
+            .booking-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .services-grid,
+            .pricing-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.1rem;
+            }
+
+            .section-title {
+                font-size: 1.8rem;
+            }
+
+            .services-grid,
+            .pricing-grid,
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .pin-form {
+                flex-direction: column;
+            }
+
+            .profile-right,
+            .booking-form-card,
+            .pricing-cta-banner {
+                padding: 26px 20px;
+            }
+
+            .pricing-table th,
+            .pricing-table td {
+                padding: 12px 14px;
+                font-size: 0.86rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ==================== EXCLUSIVE LOCATION BANNER ==================== -->
+    <div class="top-announcement">
+        ⚡ Services Available Exclusively in Safdarjung, Delhi (PIN Code: 110029) &bull; Owner: Gurbhej Singh &bull; Call: 8505927224
+    </div>
+
+    <!-- ==================== HEADER ==================== -->
+    <header id="header">
+        <div class="container nav-wrap">
+            <a href="#" class="logo">
+                <div class="logo-mark">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                    </svg>
+                </div>
+                <span>Mannat Electrician</span>
+            </a>
+
+            <button class="menu-btn" id="menuBtn" aria-label="Toggle Menu" aria-expanded="false">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#service-area">Safdarjung (110029)</a></li>
+                <li><a href="#owner">Gurbhej Singh</a></li>
+                <li><a href="#booking">Book Now</a></li>
+                <li>
+                    <a href="tel:8505927224" class="nav-call">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                        </svg>
+                        8505927224
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <!-- ==================== HERO SECTION ==================== -->
+        <section class="hero">
+            <div class="container hero-grid">
+                <div>
+                    <div class="exclusive-pill">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                        Exclusively in Safdarjung, Delhi (PIN Code: 110029)
+                    </div>
+                    <h1>Trusted Electrical Care by <span>Mannat Electrician</span></h1>
+                    <p class="hero-lead">Led by <strong>Gurbhej Singh</strong>, we provide dedicated residential and commercial electrical solutions exclusively for homes, offices, and shops in <strong>Safdarjung, Delhi (110029)</strong>.</p>
+
+                    <div class="hero-cta-box">
+                        <div class="cta-btn-row">
+                            <a href="#booking" class="btn btn-cta-hero">
+                                FOR BOOKING CLICK HERE
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </a>
+                            <a href="tel:8505927224" class="btn btn-dark" style="border: 1px solid rgba(255,255,255,0.22);">
+                                Call: 8505927224
+                            </a>
+                        </div>
+                        <div class="advance-option-tag">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                <line x1="16" y1="2" x2="16" y2="6"></line>
+                                <line x1="8" y1="2" x2="8" y2="6"></line>
+                                <line x1="3" y1="10" x2="21" y2="10"></line>
+                            </svg>
+                            Option Available: 1-Day Advance Booking (Base Visit Charge ₹200)
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Safdarjung 110029 Serviceability Check Card -->
+                <div class="pin-card">
+                    <h2>
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#D97706" stroke-width="2.5">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                        Verify Service Area (PIN: 110029)
+                    </h2>
+                    <p>Our services are strictly limited to <strong>Safdarjung, Delhi (110029)</strong>. Enter your PIN code or Safdarjung block to confirm.</p>
+
+                    <form class="pin-form" id="pinCheckForm">
+                        <input type="text" id="pinInput" placeholder="Enter PIN (110029) or Safdarjung" aria-label="Enter PIN code or locality" required>
+                        <button type="submit" class="btn btn-primary">Verify</button>
+                    </form>
+
+                    <div id="pinResult" class="pin-result" role="status"></div>
+
+                    <div class="exclusive-facts">
+                        <div>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            Exclusive Coverage: Safdarjung, Delhi (110029)
+                        </div>
+                        <div>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            Residential &amp; Commercial Specialists
+                        </div>
+                        <div>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            Transparent Pricing &amp; 1-Day Advance Booking
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== DETAILED RESIDENTIAL & COMMERCIAL SERVICES ==================== -->
+        <section id="services" class="section services-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Service Breakdown</span>
+                    <h2 class="section-title">Detailed Residential &amp; Commercial Services</h2>
+                    <p class="section-subtitle">Comprehensive electrical installations, upgrades, and fault repairs executed with high-grade materials and strict safety standards in Safdarjung, Delhi (110029).</p>
+                </div>
+
+                <!-- Residential Services Breakdown -->
+                <div id="residential" class="service-block">
+                    <div class="category-header">
+                        <div class="category-title">
+                            <div class="category-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                                    <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                                </svg>
+                            </div>
+                            <h3>Residential Electrical Services</h3>
+                        </div>
+                        <span class="category-pill">Homes, Apartments &amp; Builder Floors</span>
+                    </div>
+
+                    <div class="services-grid">
+                        <div class="service-card">
+                            <h4><span class="service-dot"></span>Complete Home Wiring &amp; Rewiring</h4>
+                            <p>Safe wiring solutions for new renovations, floor extensions, and aging residential electrical lines.</p>
+                            <ul class="service-breakdown">
+                                <li>Concealed PVC conduit &amp; open casing wiring</li>
+                                <li>Replacement of brittle or burnt copper wires</li>
+                                <li>Room-by-room circuit separation &amp; labeling</li>
+                            </ul>
+                        </div>
+
+                        <div class="service-card">
+                            <h4><span class="service-dot"></span>MCB, RCCB &amp; Distribution Boards</h4>
+                            <p>Protect your home appliances and family from short circuits, overloads, and current leakage.</p>
+                            <ul class="service-breakdown">
+                                <li>MCB &amp; Isolator box installation and upgrades</li>
+                                <li>RCCB / ELCB shock-protection installation</li>
+                                <li>Main line load balancing &amp; sub-meter fitting</li>
+                            </ul>
+                        </div>
+
+                        <div class="service-card">
+                            <h4><span class="service-dot"></span>Inverter, UPS &amp; Backup Wiring</h4>
+                            <p>Reliable power backup integration for uninterrupted lighting, fans, and Wi-Fi routers.</p>
+                            <ul class="service-breakdown">
+                                <li>Single &amp; double battery inverter installation</li>
+                                <li>Dedicated inverter phase wiring across rooms</li>
+                                <li>Automatic changeover switch setup</li>
+                            </ul>
+                        </div>
+
+                        <div class="service-card">
+                            <h4><span class="service-dot"></span>Lighting, Fans &amp; Modular Switches</h4>
+                            <p>Clean, damage-free mounting and electrical connections for interior and exterior fixtures.</p>
+                            <ul class="service-breakdown">
+                                <li>Ceiling fans, exhaust fans &amp; chandelier fitting</li>
+                                <li>LED false-ceiling panels, rope &amp; garden lights</li>
+                                <li>Modular switchboard &amp; dimmer replacement</li>
+                            </ul>
+                        </div>
+
+                        <div class="service-card">
+                            <h4><span class="service-dot"></span>Heavy Appliance Power Points</h4>
+                            <p>Dedicated high-ampere lines engineered to handle heavy domestic appliance loads safely.</p>
+                            <ul class="service-breakdown">
+                                <li>16A / 25A sockets for AC, geyser &amp; microwave</li>
+                                <li>Dedicated AC starter &amp; stabilizer connections</li>
+                                <li>RO, washing machine &amp; kitchen chimney points</li>
+                            </ul>
+                        </div>
+
+                        <div class="service-card">
+                            <h4><span class="service-dot"></span>Fault Finding &amp; Home Earthing</h4>
+                            <p>Accurate root-cause troubleshooting for recurring electrical disturbances and shock hazards.</p>
+                            <ul class="service-breakdown">
+                                <li>Tripping breaker &amp; short-circuit tracing</li>
+                                <li>Voltage fluctuation &amp; loose neutral repair</li>
+                                <li>Domestic copper/GI earthing pit testing</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Commercial Services Breakdown -->
+                <div id="commercial" class="service-block">
+                    <div class="category-header">
+                        <div class="category-title">
+                            <div class="category-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                    <rect x="4" y="2" width="16" height="20" rx="2" ry="2"></rect>
+                                    <path d="M9 22v-4h6v4"></path>
+                                    <path d="M8 6h.01"></path><path d="M16 6h.01"></path><path d="M12 6h.01"></path>
+                                    <path d="M12 10h.01"></path><path d="M16 10h.01"></path><path d="M8 10h.01"></path>
+                                </svg>
+                            </div>
+                            <h3>Commercial Electrical Services</h3>
+                        </div>
+                        <span class="category-pill">Offices, Clinics, Shops &amp; Showrooms</span>
+                    </div>
+
+                    <div class="services-grid">
+                        <div class="service-card">
+                            <h4><span class="service-dot"></span>Three-Phase Panels &amp; Load Setup</h4>
+                            <p>Heavy-duty power distribution for commercial spaces with high equipment demand.</p>
+                            <ul class="service-breakdown">
+                                <li>3-phase distribution board &amp; busbar wiring</li>
+                                <li>Phase balancing to prevent tripping</li>
+                                <li>Commercial sub-meter &amp; main switch setup</li>
+                            </ul>
+                        </div>
+
+                        <div class="service-card">
+                            <h4><span class="service-dot"></span>Office Workstation &amp; IT Power</h4>
+                            <p>Organized power delivery for desks, computers, printers, and networking cabinets.</p>
+                            <ul class="service-breakdown">
+                                <li>Under-desk power boxes &amp; UPS circuits</li>
+                                <li>Dedicated server rack &amp; router power lines</li>
+                                <li>Concealed floor raceway &amp; wall trunking</li>
+                            </ul>
+                        </div>
+
+                        <div class="service-card">
+                            <h4><span class="service-dot"></span>Retail Shop &amp; Signage Lighting</h4>
+                            <p>Bright, energy-efficient illumination designed for showrooms, boutiques, and clinics.</p>
+                            <ul class="service-breakdown">
+                                <li>Track lights, spotlights &amp; display LED strips</li>
+                                <li>Outdoor glow-signboard timers &amp; wiring</li>
+                                <li>Reception &amp; waiting-area lighting setups</li>
+                            </ul>
+                        </div>
+
+                        <div class="service-card">
+                            <h4><span class="service-dot"></span>New Commercial Fit-Outs</h4>
+                            <p>Complete end-to-end electrical execution for newly rented commercial properties.</p>
+                            <ul class="service-breakdown">
+                                <li>Full shop, salon, cafe &amp; clinic wiring</li>
+                                <li>AC cassette/split power circuit installation</li>
+                                <li>Emergency exit &amp; safety lighting points</li>
+                            </ul>
+                        </div>
+
+                        <div class="service-card">
+                            <h4><span class="service-dot"></span>Commercial UPS &amp; DG Changeover</h4>
+                            <p>Seamless switching between grid supply, online UPS, and generator power.</p>
+                            <ul class="service-breakdown">
+                                <li>Heavy-duty manual &amp; auto changeover panels</li>
+                                <li>High-capacity commercial UPS wiring</li>
+                                <li>Essential vs. non-essential load segregation</li>
+                            </ul>
+                        </div>
+
+                        <div class="service-card">
+                            <h4><span class="service-dot"></span>Preventive Safety Maintenance</h4>
+                            <p>Scheduled inspections to avoid sudden downtime and electrical fire risks.</p>
+                            <ul class="service-breakdown">
+                                <li>Panel tightening &amp; overheating checks</li>
+                                <li>Load testing &amp; commercial earthing audit</li>
+                                <li>Scheduled 1-day advance upkeep visits</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== TRANSPARENT PRICING (DIRECTLY BELOW SERVICES) ==================== -->
+        <section id="pricing" class="pricing-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Clear &amp; Honest Rates</span>
+                    <h2 class="section-title">Transparent Pricing &amp; Booking Terms</h2>
+                    <p class="section-subtitle">No hidden fees. Every customer in Safdarjung, Delhi (110029) receives clear upfront pricing before work begins.</p>
+                </div>
+
+                <!-- Highlight Pricing Cards -->
+                <div class="pricing-grid">
+                    <div class="price-card">
+                        <div class="price-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                <path d="M6 3h12"></path><path d="M6 8h12"></path>
+                                <path d="M6 13l8.5 8"></path><path d="M6 13h3a4 4 0 0 0 0-8"></path>
+                            </svg>
+                        </div>
+                        <div class="price-amount">₹200</div>
+                        <h3>Base Service Charge</h3>
+                        <p>Standard visit &amp; fault inspection charge during regular daytime hours (8:00 AM – 8:00 PM).</p>
+                    </div>
+
+                    <div class="price-card">
+                        <div class="price-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                            </svg>
+                        </div>
+                        <div class="price-amount">₹800 – ₹2,000</div>
+                        <h3>Late-Night Service Fee</h3>
+                        <p>After-hours callout fee for late-night slots (after 8:00 PM), depending on time and complexity.</p>
+                    </div>
+
+                    <div class="price-card">
+                        <div class="price-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                <line x1="16" y1="2" x2="16" y2="6"></line>
+                                <line x1="8" y1="2" x2="8" y2="6"></line>
+                                <line x1="3" y1="10" x2="21" y2="10"></line>
+                            </svg>
+                        </div>
+                        <div class="price-amount">1 Day Prior</div>
+                        <h3>1-Day Advance Booking</h3>
+                        <p>Appointments are scheduled at least <strong>1 day in advance</strong> to ensure punctual arrival in Safdarjung (110029).</p>
+                    </div>
+                </div>
+
+                <!-- Detailed Transparent Breakdown Table -->
+                <div class="pricing-table-wrap">
+                    <table class="pricing-table">
+                        <thead>
+                            <tr>
+                                <th>Pricing Component</th>
+                                <th>Details &amp; Coverage</th>
+                                <th>Charge</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Daytime Visit &amp; Inspection</strong></td>
+                                <td>On-site diagnosis &amp; minor check within Safdarjung, Delhi (110029)</td>
+                                <td class="rate-val">₹200 Base Charge</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Late-Night / After-Hours Visit</strong></td>
+                                <td>Scheduled late-night electrical support (after 8:00 PM)</td>
+                                <td class="rate-val">₹800 – ₹2,000</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Repair / Installation Labor</strong></td>
+                                <td>Quoted transparently on-site before work starts based on scope</td>
+                                <td class="rate-val">Upfront Estimate</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Wires, Switches &amp; Spare Parts</strong></td>
+                                <td>Branded electrical materials (client-supplied or billed at actuals)</td>
+                                <td class="rate-val">Actuals / As Per Bill</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Prominent CTA Paired with 1-Day Advance Booking -->
+                <div class="pricing-cta-banner">
+                    <div class="pricing-cta-info">
+                        <h3>Ready to Schedule Your Electrical Work in Safdarjung (110029)?</h3>
+                        <p>Select our <strong>1-Day Advance Booking</strong> option to reserve your preferred daytime or late-night slot with Gurbhej Singh.</p>
+                    </div>
+                    <div class="pricing-cta-actions">
+                        <a href="#booking" class="btn btn-cta-hero" id="pricingBookingCta">
+                            FOR BOOKING CLICK HERE
+                        </a>
+                        <span class="advance-option-tag" style="background: rgba(16, 185, 129, 0.2);">
+                            ✓ 1-Day Advance Booking Option
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== EXCLUSIVE SERVICE AREA SECTION ==================== -->
+        <section id="service-area" class="exclusive-area-section">
+            <div class="container">
+                <div class="area-card">
+                    <div class="area-pin-badge">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                        PIN CODE: 110029 ONLY
+                    </div>
+                    <h2>Services Available Exclusively in <span>Safdarjung, Delhi (110029)</span></h2>
+                    <p>To maintain punctual arrival times and personalized service quality, Mannat Electrician operates <strong>exclusively within Safdarjung, New Delhi (PIN code 110029)</strong>. Requests outside PIN code 110029 are not serviced.</p>
+                    <div class="safdarjung-tags">
+                        <span class="safdarjung-tag">Safdarjung Enclave (110029)</span>
+                        <span class="safdarjung-tag">Safdarjung Development Area / SDA (110029)</span>
+                        <span class="safdarjung-tag">Safdarjung Residential Blocks</span>
+                        <span class="safdarjung-tag">Safdarjung Commercial Markets</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== OWNER PROFILE (GURBHEJ SINGH) ==================== -->
+        <section id="owner" class="section">
+            <div class="container">
+                <div class="profile-card">
+                    <div class="profile-left">
+                        <div class="profile-avatar">GS</div>
+                        <h3>Gurbhej Singh</h3>
+                        <span class="role">Owner &amp; Lead Electrician</span>
+                    </div>
+                    <div class="profile-right">
+                        <span class="section-badge" style="align-self: flex-start;">Meet the Owner</span>
+                        <h2>Dedicated Craftsmanship in Safdarjung, Delhi</h2>
+                        <p><strong>Gurbhej Singh</strong> personally oversees every residential and commercial job taken by Mannat Electrician. Known across <strong>Safdarjung (110029)</strong> for accurate troubleshooting, clean wiring work, and honest pricing, Gurbhej ensures every installation meets strict safety standards.</p>
+
+                        <div class="profile-actions">
+                            <div class="phone-box">
+                                <div class="phone-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <span>Direct Phone</span>
+                                    <a href="tel:8505927224">8505927224</a>
+                                </div>
+                            </div>
+                            <a href="tel:8505927224" class="btn btn-primary">Call Gurbhej Singh</a>
+                            <a href="#booking" class="btn btn-dark">FOR BOOKING CLICK HERE</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== BOOKING & CONTACT SECTION ==================== -->
+        <section id="booking" class="section booking-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">1-Day Advance Booking</span>
+                    <h2 class="section-title">Book Your Service in Safdarjung (110029)</h2>
+                    <p class="section-subtitle">Complete the form below for a <strong>1-day advance booking</strong>, or call Gurbhej Singh directly at <strong>8505927224</strong>.</p>
+                </div>
+
+                <div class="booking-grid">
+                    <!-- Summary -->
+                    <div class="booking-info">
+                        <h3>Booking Summary</h3>
+                        <p>Key details for your Mannat Electrician appointment:</p>
+
+                        <ul class="booking-rules-list">
+                            <li>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2.5" style="flex-shrink:0;"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                <div>
+                                    <strong>Exclusive Area: Safdarjung, Delhi (110029)</strong>
+                                    Only addresses within PIN code 110029 are eligible.
+                                </div>
+                            </li>
+                            <li>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2.5" style="flex-shrink:0;"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                <div>
+                                    <strong>1-Day Advance Booking</strong>
+                                    Appointments must be booked at least 1 day ahead (earliest date: tomorrow).
+                                </div>
+                            </li>
+                            <li>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2.5" style="flex-shrink:0;"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                <div>
+                                    <strong>Transparent Pricing</strong>
+                                    ₹200 base charge (daytime) | ₹800 – ₹2,000 (late-night).
+                                </div>
+                            </li>
+                            <li>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2.5" style="flex-shrink:0;"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                <div>
+                                    <strong>Owner Contact</strong>
+                                    Gurbhej Singh — <a href="tel:8505927224" style="color:#FBBF24; font-weight:700;">8505927224</a>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Booking Form -->
+                    <div class="booking-form-card">
+                        <form id="bookingForm" novalidate>
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="custName">Full Name *</label>
+                                    <input type="text" id="custName" placeholder="Enter your name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="custPhone">Mobile Number *</label>
+                                    <input type="tel" id="custPhone" placeholder="10-digit mobile number" required>
+                                </div>
+                            </div>
+
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="custAddress">Address in Safdarjung, Delhi *</label>
+                                    <input type="text" id="custAddress" placeholder="House/Flat No., Block, Safdarjung" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="custPin">PIN Code (Exclusive: 110029) *</label>
+                                    <input type="text" id="custPin" value="110029" placeholder="110029" maxlength="6" required>
+                                    <span class="form-hint">Services are exclusively for PIN code 110029.</span>
+                                </div>
+                            </div>
+
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="serviceType">Service Category *</label>
+                                    <select id="serviceType" required>
+                                        <option value="Residential - Wiring / MCB / Inverter">Residential: Wiring, MCB &amp; Inverter</option>
+                                        <option value="Residential - Appliance / Lights / Fault">Residential: Appliance, Lights &amp; Faults</option>
+                                        <option value="Commercial - 3-Phase / Office Wiring">Commercial: 3-Phase &amp; Office Wiring</option>
+                                        <option value="Commercial - Shop / Signage / Maintenance">Commercial: Shop, Signage &amp; Maintenance</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="bookingOption">Booking Option *</label>
+                                    <select id="bookingOption" required>
+                                        <option value="1-Day Advance Booking — Daytime (₹200 Base)">1-Day Advance Booking — Daytime (₹200 Base)</option>
+                                        <option value="1-Day Advance Booking — Late-Night (₹800–₹2,000)">1-Day Advance Booking — Late-Night (₹800–₹2,000)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="bookingDate">Preferred Visit Date (Min. 1 Day in Advance) *</label>
+                                <input type="date" id="bookingDate" required>
+                                <span class="form-hint">Automatically set to tomorrow or later to honor 1-day advance booking.</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="workDetails">Describe Your Electrical Requirement *</label>
+                                <textarea id="workDetails" rows="3" placeholder="Briefly describe the installation, repair, or inspection needed..." required></textarea>
+                            </div>
+
+                            <label class="advance-booking-box">
+                                <input type="checkbox" id="confirmAdvance" required>
+                                <span>I confirm my location is in <strong>Safdarjung, Delhi (110029)</strong> and I agree to the <strong>1-day advance booking</strong> option and pricing terms (₹200 base / ₹800–₹2,000 late-night).</span>
+                            </label>
+
+                            <button type="submit" class="btn btn-cta-hero" style="width: 100%;">
+                                FOR BOOKING CLICK HERE — SUBMIT REQUEST
+                            </button>
+
+                            <div id="formFeedback" class="form-feedback" role="alert"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer>
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">Mannat Electrician</div>
+                <div class="footer-links">
+                    <a href="#services">Services</a>
+                    <a href="#pricing">Pricing</a>
+                    <a href="#service-area">Safdarjung (110029)</a>
+                    <a href="#owner">Owner: Gurbhej Singh</a>
+                    <a href="tel:8505927224">Call: 8505927224</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; <span id="year"></span> Mannat Electrician (Owner: Gurbhej Singh). Exclusively serving Safdarjung, Delhi (PIN Code: 110029). All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. Dynamic Year
+            document.getElementById('year').textContent = new Date().getFullYear();
+
+            // 2. Sticky Header Shadow
+            const header = document.getElementById('header');
+            window.addEventListener('scroll', () => {
+                header.classList.toggle('scrolled', window.scrollY > 15);
+            });
+
+            // 3. Mobile Menu Toggle
+            const menuBtn = document.getElementById('menuBtn');
+            const navLinks = document.getElementById('navLinks');
+
+            menuBtn.addEventListener('click', () => {
+                const isOpen = navLinks.classList.toggle('open');
+                menuBtn.setAttribute('aria-expanded', isOpen);
+            });
+
+            navLinks.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navLinks.classList.remove('open');
+                    menuBtn.setAttribute('aria-expanded', 'false');
+                });
+            });
+
+            // 4. Safdarjung (110029) Exclusive Area Checker
+            const pinCheckForm = document.getElementById('pinCheckForm');
+            const pinInput = document.getElementById('pinInput');
+            const pinResult = document.getElementById('pinResult');
+
+            pinCheckForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const val = pinInput.value.trim().toLowerCase();
+                if (!val) return;
+
+                if (val.includes('110029') || val.includes('safdarjung')) {
+                    pinResult.className = 'pin-result valid';
+                    pinResult.innerHTML = `
+                        ✅ <strong>Confirmed!</strong> "${escapeHtml(pinInput.value.trim())}" is within our exclusive service zone in <strong>Safdarjung, Delhi (110029)</strong>.
+                        <br><a href="#booking" style="text-decoration:underline; font-weight:800;">Proceed to 1-Day Advance Booking &rarr;</a>
+                    `;
+                } else {
+                    pinResult.className = 'pin-result invalid';
+                    pinResult.innerHTML = `
+                        ❌ Sorry, services are available <strong>exclusively in Safdarjung, Delhi (PIN code 110029)</strong>. "${escapeHtml(pinInput.value.trim())}" is outside our service zone.
+                    `;
+                }
+            });
+
+            // 5. Enforce 1-Day Advance Booking Date Minimum (Tomorrow)
+            const bookingDateInput = document.getElementById('bookingDate');
+            const tomorrow = new Date();
+            tomorrow.setDate(tomorrow.getDate() + 1);
+            const minDateStr = tomorrow.toISOString().split('T')[0];
+
+            bookingDateInput.setAttribute('min', minDateStr);
+            bookingDateInput.value = minDateStr;
+
+            // 6. Booking Form Validation & Submission
+            const bookingForm = document.getElementById('bookingForm');
+            const formFeedback = document.getElementById('formFeedback');
+
+            bookingForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+
+                const name = document.getElementById('custName').value.trim();
+                const phone = document.getElementById('custPhone').value.trim();
+                const address = document.getElementById('custAddress').value.trim();
+                const pin = document.getElementById('custPin').value.trim();
+                const serviceType = document.getElementById('serviceType').value;
+                const bookingOption = document.getElementById('bookingOption').value;
+                const selectedDate = bookingDateInput.value;
+                const workDetails = document.getElementById('workDetails').value.trim();
+                const confirmed = document.getElementById('confirmAdvance').checked;
+
+                if (!name || !phone || !address || !pin || !selectedDate || !workDetails) {
+                    showFeedback('Please complete all required fields to submit your booking.', 'error');
+                    return;
+                }
+
+                // Validate mobile number
+                const cleanPhone = phone.replace(/[\s\-+]/g, '');
+                if (!/^(\+?91)?[6-9]\d{9}$/.test(cleanPhone) && !/^\d{10}$/.test(cleanPhone)) {
+                    showFeedback('Please enter a valid 10-digit mobile number.', 'error');
+                    return;
+                }
+
+                // Enforce exclusive PIN code 110029
+                if (pin !== '110029') {
+                    showFeedback('We serve exclusively in Safdarjung, Delhi (PIN code 110029). Please enter 110029 if your address is in Safdarjung.', 'error');
+                    return;
+                }
+
+                // Enforce 1-day advance booking
+                if (selectedDate < minDateStr) {
+                    showFeedback('Bookings require at least 1 day in advance. Please select tomorrow or a later date.', 'error');
+                    return;
+                }
+
+                if (!confirmed) {
+                    showFeedback('Please confirm the Safdarjung (110029) location and 1-day advance booking checkbox.', 'error');
+                    return;
+                }
+
+                showFeedback(
+                    `Thank you, ${name}! Your ${bookingOption} request for "${serviceType}" at ${address}, Safdarjung (110029) on ${selectedDate} is ready. Call Gurbhej Singh at 8505927224 to finalize.`,
+                    'success'
+                );
+
+                bookingForm.reset();
+                document.getElementById('custPin').value = '110029';
+                bookingDateInput.value = minDateStr;
+            });
+
+            function showFeedback(message, type) {
+                formFeedback.textContent = message;
+                formFeedback.className = `form-feedback ${type}`;
+            }
+
+            function escapeHtml(str) {
+                const div = document.createElement('div');
+                div.textContent = str;
+                return div.innerHTML;
+            }
+        });
+    </script>
+</body>
+</html>
