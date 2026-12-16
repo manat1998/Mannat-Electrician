@@ -165,8 +165,9 @@
             align-items: center;
             gap: 10px;
             font-weight: 800;
-            font-size: 1.3rem;
+            font-size: 1.28rem;
             color: var(--primary);
+            white-space: nowrap;
         }
 
         .logo-mark {
@@ -178,18 +179,20 @@
             display: flex;
             align-items: center;
             justify-content: center;
+            flex-shrink: 0;
         }
 
         .nav-links {
             display: flex;
             align-items: center;
-            gap: 26px;
+            gap: 20px;
         }
 
         .nav-links a {
-            font-size: 0.94rem;
+            font-size: 0.9rem;
             font-weight: 600;
             color: var(--text-main);
+            white-space: nowrap;
             transition: var(--transition);
         }
 
@@ -200,7 +203,7 @@
         .nav-call {
             background: var(--primary);
             color: #fff !important;
-            padding: 10px 18px;
+            padding: 10px 16px;
             border-radius: 8px;
             display: inline-flex;
             align-items: center;
@@ -395,93 +398,6 @@
         }
 
         /* =========================================
-           Prominent Pricing & Booking Rules
-           ========================================= */
-        .rules-section {
-            background: #FFFBEB;
-            border-top: 1px solid #FDE68A;
-            border-bottom: 1px solid #FDE68A;
-            padding: 70px 0;
-        }
-
-        .rules-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 24px;
-        }
-
-        .rule-card {
-            background: var(--bg-white);
-            border: 2px solid #FDE68A;
-            border-radius: 14px;
-            padding: 32px 26px;
-            text-align: center;
-            box-shadow: var(--shadow-sm);
-            transition: var(--transition);
-            position: relative;
-        }
-
-        .rule-card:hover {
-            transform: translateY(-4px);
-            border-color: var(--accent);
-            box-shadow: var(--shadow-md);
-        }
-
-        .rule-icon {
-            width: 58px;
-            height: 58px;
-            margin: 0 auto 18px;
-            border-radius: 14px;
-            background: var(--primary);
-            color: var(--accent);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .rule-price {
-            font-size: 2rem;
-            font-weight: 800;
-            color: var(--primary);
-            margin-bottom: 6px;
-        }
-
-        .rule-price span {
-            color: var(--accent-dark);
-        }
-
-        .rule-card h3 {
-            font-size: 1.15rem;
-            font-weight: 700;
-            color: var(--primary);
-            margin-bottom: 10px;
-        }
-
-        .rule-card p {
-            color: var(--text-muted);
-            font-size: 0.94rem;
-        }
-
-        .rules-notice {
-            margin-top: 28px;
-            background: var(--primary);
-            color: #F8FAFC;
-            padding: 18px 24px;
-            border-radius: 12px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 12px;
-            text-align: center;
-            font-size: 0.96rem;
-            font-weight: 500;
-        }
-
-        .rules-notice strong {
-            color: var(--accent);
-        }
-
-        /* =========================================
            Residential & Commercial Services
            ========================================= */
         .services-section {
@@ -583,7 +499,203 @@
         }
 
         /* =========================================
-           Gurpreet Singh Profile Section
+           Prominent Pricing & Booking Rules
+           (Placed directly below Services)
+           ========================================= */
+        .rules-section {
+            background: #FFFBEB;
+            border-top: 1px solid #FDE68A;
+            border-bottom: 1px solid #FDE68A;
+            padding: 75px 0;
+        }
+
+        .rules-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .rule-card {
+            background: var(--bg-white);
+            border: 2px solid #FDE68A;
+            border-radius: 14px;
+            padding: 32px 26px;
+            text-align: center;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .rule-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--accent);
+            box-shadow: var(--shadow-md);
+        }
+
+        .rule-icon {
+            width: 58px;
+            height: 58px;
+            margin: 0 auto 18px;
+            border-radius: 14px;
+            background: var(--primary);
+            color: var(--accent);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .rule-price {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: 6px;
+        }
+
+        .rule-price span {
+            color: var(--accent-dark);
+        }
+
+        .rule-card h3 {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+
+        .rule-card p {
+            color: var(--text-muted);
+            font-size: 0.94rem;
+        }
+
+        .rules-notice {
+            margin-top: 28px;
+            background: var(--primary);
+            color: #F8FAFC;
+            padding: 18px 24px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            text-align: center;
+            font-size: 0.96rem;
+            font-weight: 500;
+        }
+
+        .rules-notice strong {
+            color: var(--accent);
+        }
+
+        /* =========================================
+           Dedicated Service Areas Section
+           ========================================= */
+        .areas-section {
+            background: var(--primary);
+            color: #FFFFFF;
+            padding: 80px 0;
+        }
+
+        .areas-section .section-badge {
+            background: rgba(245, 158, 11, 0.2);
+            color: var(--accent-bright);
+        }
+
+        .areas-section .section-title {
+            color: #FFFFFF;
+        }
+
+        .areas-section .section-subtitle {
+            color: #CBD5E1;
+        }
+
+        .areas-panel {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 18px;
+            padding: 36px;
+        }
+
+        .area-tags-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 28px;
+        }
+
+        .area-select-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            color: #F8FAFC;
+            padding: 10px 18px;
+            border-radius: 50px;
+            font-family: inherit;
+            font-size: 0.94rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .area-select-tag:hover {
+            border-color: var(--accent);
+            background: rgba(245, 158, 11, 0.16);
+            transform: translateY(-2px);
+        }
+
+        .area-select-tag.active {
+            background: var(--accent);
+            color: var(--primary);
+            border-color: var(--accent);
+            box-shadow: 0 6px 18px rgba(245, 158, 11, 0.35);
+        }
+
+        .area-detail-box {
+            background: rgba(15, 23, 42, 0.85);
+            border: 1px solid rgba(245, 158, 11, 0.35);
+            border-radius: 12px;
+            padding: 24px 28px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .area-detail-text h3 {
+            font-size: 1.25rem;
+            color: var(--accent-bright);
+            margin-bottom: 4px;
+        }
+
+        .area-detail-text p {
+            color: #CBD5E1;
+            font-size: 0.95rem;
+        }
+
+        .area-detail-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .areas-footnote {
+            text-align: center;
+            margin-top: 22px;
+            color: #94A3B8;
+            font-size: 0.9rem;
+        }
+
+        .areas-footnote a {
+            color: var(--accent-bright);
+            font-weight: 700;
+            text-decoration: underline;
+        }
+
+        /* =========================================
+           Gurbhej Singh Profile Section
            ========================================= */
         .profile-card {
             background: var(--bg-white);
@@ -894,20 +1006,7 @@
         /* =========================================
            Responsive Breakpoints
            ========================================= */
-        @media (max-width: 992px) {
-            .hero-grid,
-            .profile-card,
-            .contact-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .rules-grid,
-            .services-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-        }
-
-        @media (max-width: 768px) {
+        @media (max-width: 1024px) {
             .menu-btn {
                 display: block;
             }
@@ -930,6 +1029,19 @@
                 display: flex;
             }
 
+            .hero-grid,
+            .profile-card,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .rules-grid,
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
             .hero-top h1 {
                 font-size: 2.15rem;
             }
@@ -948,8 +1060,9 @@
             }
 
             .profile-right,
-            .booking-form-card {
-                padding: 28px 22px;
+            .booking-form-card,
+            .areas-panel {
+                padding: 26px 20px;
             }
         }
     </style>
@@ -978,10 +1091,11 @@
 
             <ul class="nav-links" id="navLinks">
                 <li><a href="#service-checker">Check Area</a></li>
-                <li><a href="#pricing-rules">Pricing &amp; Rules</a></li>
                 <li><a href="#residential">Residential</a></li>
                 <li><a href="#commercial">Commercial</a></li>
-                <li><a href="#profile">Gurpreet Singh</a></li>
+                <li><a href="#pricing-rules">Pricing &amp; Rules</a></li>
+                <li><a href="#service-areas">Service Areas</a></li>
+                <li><a href="#profile">Gurbhej Singh</a></li>
                 <li><a href="#contact">Book Now</a></li>
                 <li>
                     <a href="tel:8505927224" class="nav-call">
@@ -1041,70 +1155,6 @@
                     </div>
 
                     <div id="checkerResult" class="checker-result" role="status"></div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== PROMINENT PRICING & BOOKING RULES ==================== -->
-        <section id="pricing-rules" class="rules-section">
-            <div class="container">
-                <div class="section-header">
-                    <span class="section-badge">Important Policy</span>
-                    <h2 class="section-title">Transparent Pricing &amp; Booking Rules</h2>
-                    <p class="section-subtitle">Please review our clear service charges and advance scheduling policy before booking your appointment.</p>
-                </div>
-
-                <div class="rules-grid">
-                    <!-- Rule 1: Base Charge -->
-                    <div class="rule-card">
-                        <div class="rule-icon">
-                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-                                <path d="M6 3h12"></path>
-                                <path d="M6 8h12"></path>
-                                <path d="M6 13l8.5 8"></path>
-                                <path d="M6 13h3a4 4 0 0 0 0-8"></path>
-                            </svg>
-                        </div>
-                        <div class="rule-price"><span>₹200</span></div>
-                        <h3>Base Service Charge</h3>
-                        <p>Standard visit &amp; inspection charge of <strong>₹200</strong> applies to all bookings during regular daytime service hours.</p>
-                    </div>
-
-                    <!-- Rule 2: Late-Night Fee -->
-                    <div class="rule-card">
-                        <div class="rule-icon">
-                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-                                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-                            </svg>
-                        </div>
-                        <div class="rule-price"><span>₹800 – ₹2,000</span></div>
-                        <h3>Late-Night Service Fee</h3>
-                        <p>After-hours and late-night callouts carry an additional fee between <strong>₹800 and ₹2,000</strong> depending on time and job complexity.</p>
-                    </div>
-
-                    <!-- Rule 3: Advance Booking -->
-                    <div class="rule-card">
-                        <div class="rule-icon">
-                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-                                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
-                                <line x1="16" y1="2" x2="16" y2="6"></line>
-                                <line x1="8" y1="2" x2="8" y2="6"></line>
-                                <line x1="3" y1="10" x2="21" y2="10"></line>
-                            </svg>
-                        </div>
-                        <div class="rule-price"><span>1 Day</span> Prior</div>
-                        <h3>Advance Booking Required</h3>
-                        <p>All service appointments must be booked <strong>at least one day (24 hours) in advance</strong> to guarantee timely arrival.</p>
-                    </div>
-                </div>
-
-                <div class="rules-notice">
-                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2.5" style="flex-shrink:0;">
-                        <circle cx="12" cy="12" r="10"></circle>
-                        <line x1="12" y1="8" x2="12" y2="12"></line>
-                        <line x1="12" y1="16" x2="12.01" y2="16"></line>
-                    </svg>
-                    <span><strong>Note:</strong> Material &amp; spare parts costs (if required) are billed separately with full transparency after inspection.</span>
                 </div>
             </div>
         </section>
@@ -1215,19 +1265,154 @@
             </div>
         </section>
 
-        <!-- ==================== OWNER PROFILE (GURPREET SINGH) ==================== -->
+        <!-- ==================== TRANSPARENT PRICING & BOOKING RULES (DIRECTLY BELOW SERVICES) ==================== -->
+        <section id="pricing-rules" class="rules-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Important Policy</span>
+                    <h2 class="section-title">Transparent Pricing &amp; Booking Rules</h2>
+                    <p class="section-subtitle">Please review our clear service charges and advance scheduling policy before booking your appointment.</p>
+                </div>
+
+                <div class="rules-grid">
+                    <!-- Rule 1: Base Charge -->
+                    <div class="rule-card">
+                        <div class="rule-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                <path d="M6 3h12"></path>
+                                <path d="M6 8h12"></path>
+                                <path d="M6 13l8.5 8"></path>
+                                <path d="M6 13h3a4 4 0 0 0 0-8"></path>
+                            </svg>
+                        </div>
+                        <div class="rule-price"><span>₹200</span></div>
+                        <h3>Base Service Charge</h3>
+                        <p>Standard visit &amp; inspection charge of <strong>₹200</strong> applies to all bookings during regular daytime service hours.</p>
+                    </div>
+
+                    <!-- Rule 2: Late-Night Fee -->
+                    <div class="rule-card">
+                        <div class="rule-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                            </svg>
+                        </div>
+                        <div class="rule-price"><span>₹800 – ₹2,000</span></div>
+                        <h3>Late-Night Service Fee</h3>
+                        <p>After-hours and late-night callouts carry an additional fee between <strong>₹800 and ₹2,000</strong> depending on time and job complexity.</p>
+                    </div>
+
+                    <!-- Rule 3: Advance Booking -->
+                    <div class="rule-card">
+                        <div class="rule-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                <line x1="16" y1="2" x2="16" y2="6"></line>
+                                <line x1="8" y1="2" x2="8" y2="6"></line>
+                                <line x1="3" y1="10" x2="21" y2="10"></line>
+                            </svg>
+                        </div>
+                        <div class="rule-price"><span>1 Day</span> Prior</div>
+                        <h3>Advance Booking Required</h3>
+                        <p>All service appointments must be booked <strong>at least one day (24 hours) in advance</strong> to guarantee timely arrival.</p>
+                    </div>
+                </div>
+
+                <div class="rules-notice">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2.5" style="flex-shrink:0;">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="12" y1="8" x2="12" y2="12"></line>
+                        <line x1="12" y1="16" x2="12.01" y2="16"></line>
+                    </svg>
+                    <span><strong>Note:</strong> Material &amp; spare parts costs (if required) are billed separately with full transparency after inspection.</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== DEDICATED SERVICE AREAS SECTION ==================== -->
+        <section id="service-areas" class="areas-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Coverage Map</span>
+                    <h2 class="section-title">Active Service Areas</h2>
+                    <p class="section-subtitle">Select your locality below to confirm active coverage and pre-fill your advance booking request.</p>
+                </div>
+
+                <div class="areas-panel">
+                    <div class="area-tags-grid" id="areaTagsGrid">
+                        <button type="button" class="area-select-tag active" data-area="Model Town" data-note="Full residential & commercial coverage with morning & evening slots.">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            Model Town
+                        </button>
+                        <button type="button" class="area-select-tag" data-area="Sector 14" data-note="Priority coverage for homes, apartments, and Sector 14 market shops.">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            Sector 14
+                        </button>
+                        <button type="button" class="area-select-tag" data-area="Civil Lines" data-note="Active service for bungalows, offices, and institutional buildings.">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            Civil Lines
+                        </button>
+                        <button type="button" class="area-select-tag" data-area="Sector 15" data-note="Daily scheduled visits for residential blocks and commercial plazas.">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            Sector 15
+                        </button>
+                        <button type="button" class="area-select-tag" data-area="Sector 17" data-note="Full coverage for residential flats and retail showrooms.">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            Sector 17
+                        </button>
+                        <button type="button" class="area-select-tag" data-area="Main Market" data-note="Specialized support for shops, signage lighting, and three-phase panels.">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            Main Market
+                        </button>
+                        <button type="button" class="area-select-tag" data-area="Green Park" data-note="Complete home wiring, inverter, and appliance point installations.">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            Green Park
+                        </button>
+                        <button type="button" class="area-select-tag" data-area="Shastri Nagar" data-note="Active daily routes for residential repairs and MCB upgrades.">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            Shastri Nagar
+                        </button>
+                        <button type="button" class="area-select-tag" data-area="Vijay Nagar" data-note="Covered for 1-day advance residential and commercial bookings.">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            Vijay Nagar
+                        </button>
+                        <button type="button" class="area-select-tag" data-area="Raj Nagar" data-note="Active service coverage for homes, offices, and clinics.">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            Raj Nagar
+                        </button>
+                    </div>
+
+                    <div class="area-detail-box" id="areaDetailBox">
+                        <div class="area-detail-text">
+                            <h3 id="selectedAreaTitle">Active Service Area: Model Town</h3>
+                            <p id="selectedAreaNote">Full residential &amp; commercial coverage with morning &amp; evening slots. Base charge ₹200 (book 1 day in advance).</p>
+                        </div>
+                        <div class="area-detail-actions">
+                            <a href="#contact" class="btn btn-primary" id="bookSelectedAreaBtn">Book in Model Town</a>
+                            <a href="tel:8505927224" class="btn btn-dark" style="border: 1px solid rgba(255,255,255,0.2);">Call 8505927224</a>
+                        </div>
+                    </div>
+
+                    <p class="areas-footnote">
+                        Don't see your colony listed? Call Gurbhej Singh directly at <a href="tel:8505927224">8505927224</a> to verify coverage.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== OWNER PROFILE (GURBHEJ SINGH) ==================== -->
         <section id="profile" class="section">
             <div class="container">
                 <div class="profile-card">
                     <div class="profile-left">
                         <div class="profile-avatar">GS</div>
-                        <h3>Gurpreet Singh</h3>
+                        <h3>Gurbhej Singh</h3>
                         <span class="role">Founder &amp; Lead Electrician</span>
                     </div>
                     <div class="profile-right">
                         <span class="section-badge" style="align-self: flex-start;">Your Trusted Electrician</span>
                         <h2>Experienced, Punctual &amp; Safety-Focused</h2>
-                        <p><strong>Gurpreet Singh</strong> leads Mannat Electrician with a commitment to honest pricing, clean workmanship, and zero-compromise electrical safety. Whether it is a minor switch replacement at home or a three-phase commercial setup, every job is handled with care and accountability.</p>
+                        <p><strong>Gurbhej Singh</strong> leads Mannat Electrician with a commitment to honest pricing, clean workmanship, and zero-compromise electrical safety. Whether it is a minor switch replacement at home or a three-phase commercial setup, every job is handled with care and accountability.</p>
 
                         <div class="profile-highlights">
                             <div class="highlight-item">
@@ -1260,7 +1445,7 @@
                                     <a href="tel:8505927224">8505927224</a>
                                 </div>
                             </div>
-                            <a href="tel:8505927224" class="btn btn-primary">Call Gurpreet Singh</a>
+                            <a href="tel:8505927224" class="btn btn-primary">Call Gurbhej Singh</a>
                             <a href="#contact" class="btn btn-dark">Book Online</a>
                         </div>
                     </div>
@@ -1274,7 +1459,7 @@
                 <div class="section-header">
                     <span class="section-badge">Schedule Service</span>
                     <h2 class="section-title">Book Your Appointment</h2>
-                    <p class="section-subtitle">Submit your booking request at least one day in advance, or call Gurpreet Singh on <strong>8505927224</strong>.</p>
+                    <p class="section-subtitle">Submit your booking request at least one day in advance, or call Gurbhej Singh directly on <strong>8505927224</strong>.</p>
                 </div>
 
                 <div class="contact-grid">
@@ -1288,7 +1473,7 @@
                                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2.5" style="flex-shrink:0;"><polyline points="20 6 9 17 4 12"></polyline></svg>
                                 <div>
                                     <strong>Contact Person &amp; Mobile</strong>
-                                    Gurpreet Singh — <a href="tel:8505927224" style="color:#FBBF24; font-weight:700;">8505927224</a>
+                                    Gurbhej Singh — <a href="tel:8505927224" style="color:#FBBF24; font-weight:700;">8505927224</a>
                                 </div>
                             </li>
                             <li>
@@ -1390,14 +1575,15 @@
                 <div class="footer-brand">Mannat Electrician</div>
                 <div class="footer-links">
                     <a href="#service-checker">Check Locality</a>
-                    <a href="#pricing-rules">Pricing &amp; Rules</a>
                     <a href="#residential">Residential</a>
                     <a href="#commercial">Commercial</a>
-                    <a href="tel:8505927224">Gurpreet Singh: 8505927224</a>
+                    <a href="#pricing-rules">Pricing &amp; Rules</a>
+                    <a href="#service-areas">Service Areas</a>
+                    <a href="tel:8505927224">Gurbhej Singh: 8505927224</a>
                 </div>
             </div>
             <div class="footer-bottom">
-                &copy; <span id="year"></span> Mannat Electrician (Gurpreet Singh). All rights reserved.
+                &copy; <span id="year"></span> Mannat Electrician (Gurbhej Singh). All rights reserved.
             </div>
         </div>
     </footer>
@@ -1431,7 +1617,6 @@
             });
 
             // 4. Serviceability Checker Logic
-            // Customize this array with your exact serviceable localities / sectors / pin codes
             const serviceableAreas = [
                 'model town', 'sector 14', 'sector 15', 'sector 17', 'civil lines',
                 'main market', 'green park', 'shastri nagar', 'vijay nagar',
@@ -1461,7 +1646,6 @@
                         <br><a href="#contact" id="prefillBookingLink">Proceed to Book for ${escapeHtml(query)} &rarr;</a>
                     `;
 
-                    // Prefill the booking form locality field when user clicks Proceed
                     const prefillLink = document.getElementById('prefillBookingLink');
                     if (prefillLink) {
                         prefillLink.addEventListener('click', () => {
@@ -1472,7 +1656,7 @@
                     checkerResult.className = 'checker-result unavailable';
                     checkerResult.innerHTML = `
                         ⚠️ <strong>"${escapeHtml(query)}"</strong> is outside our standard online list.
-                        <br>Please call Gurpreet Singh directly at <a href="tel:8505927224">8505927224</a> to confirm special visit availability.
+                        <br>Please call Gurbhej Singh directly at <a href="tel:8505927224">8505927224</a> to confirm special visit availability.
                     `;
                 }
             }
@@ -1482,7 +1666,6 @@
                 checkLocality(localityInput.value);
             });
 
-            // Quick-test locality chips
             document.querySelectorAll('.sample-chip').forEach(chip => {
                 chip.addEventListener('click', () => {
                     const loc = chip.getAttribute('data-locality');
@@ -1491,7 +1674,33 @@
                 });
             });
 
-            // 5. Enforce "At Least One Day in Advance" on Date Input
+            // 5. Interactive Service Areas Section Tags
+            const areaTags = document.querySelectorAll('.area-select-tag');
+            const selectedAreaTitle = document.getElementById('selectedAreaTitle');
+            const selectedAreaNote = document.getElementById('selectedAreaNote');
+            const bookSelectedAreaBtn = document.getElementById('bookSelectedAreaBtn');
+            let currentSelectedArea = 'Model Town';
+
+            areaTags.forEach(tag => {
+                tag.addEventListener('click', () => {
+                    areaTags.forEach(t => t.classList.remove('active'));
+                    tag.classList.add('active');
+
+                    const areaName = tag.getAttribute('data-area');
+                    const areaNote = tag.getAttribute('data-note');
+                    currentSelectedArea = areaName;
+
+                    selectedAreaTitle.textContent = `Active Service Area: ${areaName}`;
+                    selectedAreaNote.textContent = `${areaNote} Base charge ₹200 (book 1 day in advance).`;
+                    bookSelectedAreaBtn.textContent = `Book in ${areaName}`;
+                });
+            });
+
+            bookSelectedAreaBtn.addEventListener('click', () => {
+                custLocalityInput.value = currentSelectedArea;
+            });
+
+            // 6. Enforce "At Least One Day in Advance" on Date Input
             const bookingDateInput = document.getElementById('bookingDate');
             const tomorrow = new Date();
             tomorrow.setDate(tomorrow.getDate() + 1);
@@ -1500,7 +1709,7 @@
             bookingDateInput.setAttribute('min', minDateStr);
             bookingDateInput.value = minDateStr;
 
-            // 6. Booking Form Validation & Submission
+            // 7. Booking Form Validation & Submission
             const bookingForm = document.getElementById('bookingForm');
             const formFeedback = document.getElementById('formFeedback');
 
@@ -1521,14 +1730,12 @@
                     return;
                 }
 
-                // Validate 10-digit Indian mobile number
                 const digitsOnly = phone.replace(/[\s\-+]/g, '');
                 if (!/^(\+?91)?[6-9]\d{9}$/.test(digitsOnly) && !/^\d{10}$/.test(digitsOnly)) {
                     showFeedback('Please enter a valid 10-digit mobile number.', 'error');
                     return;
                 }
 
-                // Double-check 1-day advance booking rule
                 if (selectedDate < minDateStr) {
                     showFeedback('Bookings must be made at least one day in advance. Please select tomorrow or a later date.', 'error');
                     return;
@@ -1539,9 +1746,8 @@
                     return;
                 }
 
-                // Success Confirmation
                 showFeedback(
-                    `Thank you, ${name}! Your request for "${serviceType}" in ${locality} on ${selectedDate} (${timeSlot}) is ready. For quick confirmation, call Gurpreet Singh at 8505927224.`,
+                    `Thank you, ${name}! Your request for "${serviceType}" in ${locality} on ${selectedDate} (${timeSlot}) is ready. For quick confirmation, call Gurbhej Singh at 8505927224.`,
                     'success'
                 );
 
