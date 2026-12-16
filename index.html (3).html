@@ -1,9 +1,37 @@
+Here is the updated, complete index.html tailored to your Mannat Electrician
+prompt and specification.
+
+What Was Upgraded & Added:
+
+1.  Transparent Tier Pricing (₹349 onwards) Below Each Service Tier: Every card
+    in both the Residential and Commercial sections now displays a clear pricing
+    bar directly below its breakdown (starting from ₹349 onwards), plus a quick
+    "Book Tier" link that auto-selects that service in the booking form. The
+    Transparent Pricing section directly below Services also reflects ₹349
+    onwards across the rate cards and breakdown table.
+2.  Interactive Accordions Under Both Service Sections: Added
+    expandable/collapsible FAQ & technical checklist accordions directly beneath
+    both Residential Services and Commercial Services so visitors can inspect
+    scope, materials, and safety details without cluttering the page.
+3.  Interactive Project Galleries + Lightbox Modal: Added dedicated Work
+    Showcase Galleries under both Residential and Commercial sections featuring
+    crisp custom-illustrated project cards for Safdarjung, New Delhi (110029).
+    Clicking any gallery card opens an interactive Lightbox Modal with
+    Previous/Next navigation and a direct "Book Similar Service" button.
+4.  Exclusive Safdarjung (110029) Verification & 1-Day Advance Booking:
+    Preserved the Safdarjung, New Delhi (110029) PIN checker, interactive
+    Safdarjung area tags, Gurbhej Singh owner profile (8505927224), prominent
+    "FOR BOOKING CLICK HERE" CTAs, and strict 1-day advance booking date
+    validation.
+
+Save the code below as index.html and open it in any browser.
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mannat Electrician | Safdarjung, Delhi (110029) — Owner: Gurbhej Singh</title>
+    <title>Mannat Electrician | Safdarjung, New Delhi (110029) — Owner: Gurbhej Singh</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -71,7 +99,7 @@
 
         .section-header {
             text-align: center;
-            max-width: 720px;
+            max-width: 740px;
             margin: 0 auto 48px;
         }
 
@@ -119,7 +147,7 @@
             background: linear-gradient(135deg, var(--accent-bright) 0%, var(--accent) 100%);
             color: var(--primary);
             padding: 16px 32px;
-            font-size: 1.05rem;
+            font-size: 1.04rem;
             letter-spacing: 0.4px;
             box-shadow: 0 8px 25px rgba(245, 158, 11, 0.4);
         }
@@ -210,11 +238,11 @@
         .nav-links {
             display: flex;
             align-items: center;
-            gap: 22px;
+            gap: 20px;
         }
 
         .nav-links a {
-            font-size: 0.92rem;
+            font-size: 0.9rem;
             font-weight: 600;
             color: var(--text-main);
             white-space: nowrap;
@@ -250,7 +278,7 @@
         }
 
         /* =========================================
-           Hero Section + Exclusive Area Checker
+           Hero Section + Safdarjung Area Checker
            ========================================= */
         .hero {
             background: linear-gradient(135deg, var(--primary) 0%, #172554 100%);
@@ -306,7 +334,7 @@
             flex-direction: column;
             align-items: flex-start;
             gap: 14px;
-            max-width: 540px;
+            max-width: 560px;
         }
 
         .cta-btn-row {
@@ -406,7 +434,6 @@
             display: grid;
             gap: 10px;
             font-size: 0.88rem;
-            color: var(--text-muted);
         }
 
         .exclusive-facts div {
@@ -418,14 +445,14 @@
         }
 
         /* =========================================
-           Detailed Residential & Commercial Services
+           Residential & Commercial Services + Tier Pricing
            ========================================= */
         .services-section {
             background-color: var(--bg-light);
         }
 
         .service-block {
-            margin-bottom: 56px;
+            margin-bottom: 72px;
         }
 
         .service-block:last-child {
@@ -439,7 +466,7 @@
             flex-wrap: wrap;
             gap: 12px;
             padding-bottom: 16px;
-            margin-bottom: 26px;
+            margin-bottom: 28px;
             border-bottom: 2px solid var(--border);
         }
 
@@ -485,7 +512,7 @@
             background: var(--bg-white);
             border: 1px solid var(--border);
             border-radius: var(--radius);
-            padding: 28px 24px;
+            padding: 26px 22px 20px;
             transition: var(--transition);
             display: flex;
             flex-direction: column;
@@ -498,7 +525,7 @@
         }
 
         .service-card h4 {
-            font-size: 1.14rem;
+            font-size: 1.12rem;
             font-weight: 800;
             color: var(--primary);
             margin-bottom: 8px;
@@ -517,18 +544,18 @@
 
         .service-card > p {
             color: var(--text-muted);
-            font-size: 0.92rem;
+            font-size: 0.91rem;
             margin-bottom: 14px;
         }
 
         .service-breakdown {
-            margin-top: auto;
             padding-top: 12px;
             border-top: 1px dashed var(--border);
+            margin-bottom: 16px;
         }
 
         .service-breakdown li {
-            font-size: 0.86rem;
+            font-size: 0.85rem;
             color: var(--text-main);
             font-weight: 500;
             margin-bottom: 6px;
@@ -547,8 +574,223 @@
             font-weight: 800;
         }
 
+        /* Transparent Pricing Bar Below Each Service Tier */
+        .tier-price-bar {
+            margin-top: auto;
+            background: #FFFBEB;
+            border: 1px solid #FDE68A;
+            border-radius: 10px;
+            padding: 11px 14px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .tier-price-info span {
+            display: block;
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: var(--text-muted);
+        }
+
+        .tier-price-info strong {
+            font-size: 1.05rem;
+            font-weight: 800;
+            color: var(--accent-dark);
+        }
+
+        .tier-book-btn {
+            background: var(--primary);
+            color: #FFFFFF;
+            font-size: 0.8rem;
+            font-weight: 700;
+            padding: 7px 12px;
+            border-radius: 7px;
+            transition: var(--transition);
+            white-space: nowrap;
+        }
+
+        .tier-book-btn:hover {
+            background: var(--accent);
+            color: var(--primary);
+        }
+
         /* =========================================
-           Transparent Pricing Section (Directly Below Services)
+           Interactive Galleries & Accordions Under Each Service Section
+           ========================================= */
+        .interactive-extras {
+            margin-top: 34px;
+            display: grid;
+            grid-template-columns: 1.05fr 0.95fr;
+            gap: 28px;
+            align-items: start;
+        }
+
+        .extras-box {
+            background: var(--bg-white);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 24px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .extras-heading {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 16px;
+        }
+
+        .extras-heading h4 {
+            font-size: 1.08rem;
+            font-weight: 800;
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .extras-hint {
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: var(--accent-dark);
+        }
+
+        /* Interactive Gallery Grid */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+        }
+
+        .gallery-item {
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            overflow: hidden;
+            background: var(--bg-light);
+            cursor: pointer;
+            transition: var(--transition);
+            text-align: left;
+            padding: 0;
+            font-family: inherit;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-3px);
+            border-color: var(--accent);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .gallery-thumb {
+            height: 98px;
+            background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            color: var(--accent-bright);
+        }
+
+        .gallery-zoom-badge {
+            position: absolute;
+            bottom: 6px;
+            right: 6px;
+            background: rgba(11, 17, 32, 0.8);
+            color: #fff;
+            font-size: 0.68rem;
+            font-weight: 700;
+            padding: 2px 7px;
+            border-radius: 50px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .gallery-caption {
+            padding: 10px;
+        }
+
+        .gallery-caption strong {
+            display: block;
+            font-size: 0.82rem;
+            color: var(--primary);
+            line-height: 1.25;
+            margin-bottom: 3px;
+        }
+
+        .gallery-caption span {
+            font-size: 0.74rem;
+            color: var(--text-muted);
+            font-weight: 600;
+        }
+
+        /* Interactive Accordion */
+        .accordion-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .accordion-item {
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            overflow: hidden;
+            background: var(--bg-light);
+        }
+
+        .accordion-trigger {
+            width: 100%;
+            background: transparent;
+            border: none;
+            padding: 14px 16px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            text-align: left;
+            font-family: inherit;
+            font-size: 0.92rem;
+            font-weight: 700;
+            color: var(--primary);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .accordion-trigger:hover {
+            background: rgba(245, 158, 11, 0.08);
+        }
+
+        .accordion-trigger[aria-expanded="true"] {
+            background: #FFFBEB;
+            color: var(--accent-dark);
+        }
+
+        .accordion-chevron {
+            flex-shrink: 0;
+            transition: transform 0.25s ease;
+        }
+
+        .accordion-trigger[aria-expanded="true"] .accordion-chevron {
+            transform: rotate(180deg);
+        }
+
+        .accordion-content {
+            display: none;
+            padding: 0 16px 14px;
+            font-size: 0.88rem;
+            color: var(--text-muted);
+            background: #FFFFFF;
+            border-top: 1px solid var(--border);
+            padding-top: 12px;
+        }
+
+        .accordion-content.open {
+            display: block;
+        }
+
+        /* =========================================
+           Transparent Pricing Section
            ========================================= */
         .pricing-section {
             background: #FFFBEB;
@@ -593,7 +835,7 @@
         }
 
         .price-amount {
-            font-size: 2rem;
+            font-size: 1.9rem;
             font-weight: 800;
             color: var(--accent-dark);
             margin-bottom: 6px;
@@ -611,7 +853,6 @@
             font-size: 0.93rem;
         }
 
-        /* Transparent Rate Breakdown Table */
         .pricing-table-wrap {
             background: var(--bg-white);
             border: 1px solid #FDE68A;
@@ -648,11 +889,10 @@
 
         .pricing-table .rate-val {
             font-weight: 800;
-            color: var(--primary);
+            color: var(--accent-dark);
             white-space: nowrap;
         }
 
-        /* Prominent CTA Banner inside Pricing */
         .pricing-cta-banner {
             background: var(--primary);
             color: #FFFFFF;
@@ -699,7 +939,7 @@
             border-radius: 18px;
             padding: 44px 36px;
             text-align: center;
-            max-width: 880px;
+            max-width: 920px;
             margin: 0 auto;
         }
 
@@ -738,16 +978,41 @@
             flex-wrap: wrap;
             justify-content: center;
             gap: 12px;
+            margin-bottom: 22px;
         }
 
         .safdarjung-tag {
             background: rgba(255, 255, 255, 0.09);
-            border: 1px solid rgba(255, 255, 255, 0.18);
-            padding: 9px 18px;
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            padding: 10px 18px;
             border-radius: 50px;
             font-size: 0.9rem;
             font-weight: 600;
             color: #F8FAFC;
+            cursor: pointer;
+            font-family: inherit;
+            transition: var(--transition);
+        }
+
+        .safdarjung-tag:hover,
+        .safdarjung-tag.active {
+            background: var(--accent);
+            color: var(--primary);
+            border-color: var(--accent);
+        }
+
+        .area-selected-note {
+            background: rgba(11, 17, 32, 0.7);
+            border: 1px solid rgba(245, 158, 11, 0.35);
+            border-radius: 12px;
+            padding: 16px 22px;
+            display: inline-flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+            font-size: 0.93rem;
+            color: #E2E8F0;
         }
 
         /* =========================================
@@ -1008,6 +1273,131 @@
         }
 
         /* =========================================
+           Gallery Lightbox Modal
+           ========================================= */
+        .modal-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(11, 17, 32, 0.84);
+            backdrop-filter: blur(6px);
+            z-index: 2000;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .modal-overlay.open {
+            display: flex;
+        }
+
+        .modal-card {
+            background: var(--bg-white);
+            border-radius: 16px;
+            max-width: 560px;
+            width: 100%;
+            overflow: hidden;
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.45);
+            animation: modalFadeIn 0.2s ease;
+        }
+
+        @keyframes modalFadeIn {
+            from { opacity: 0; transform: scale(0.96); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        .modal-visual {
+            height: 220px;
+            background: linear-gradient(135deg, var(--primary) 0%, #1E293B 100%);
+            color: var(--accent-bright);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            position: relative;
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 14px;
+            right: 14px;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.14);
+            color: #FFFFFF;
+            border: none;
+            font-size: 1.3rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal-close:hover {
+            background: var(--accent);
+            color: var(--primary);
+        }
+
+        .modal-body {
+            padding: 26px;
+        }
+
+        .modal-tag {
+            display: inline-block;
+            background: rgba(245, 158, 11, 0.16);
+            color: var(--accent-dark);
+            font-size: 0.76rem;
+            font-weight: 800;
+            padding: 4px 10px;
+            border-radius: 50px;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+        }
+
+        .modal-body h3 {
+            font-size: 1.35rem;
+            color: var(--primary);
+            margin-bottom: 8px;
+        }
+
+        .modal-body p {
+            color: var(--text-muted);
+            font-size: 0.94rem;
+            margin-bottom: 18px;
+        }
+
+        .modal-footer {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            padding-top: 16px;
+            border-top: 1px solid var(--border);
+        }
+
+        .modal-nav {
+            display: flex;
+            gap: 8px;
+        }
+
+        .modal-nav button {
+            padding: 8px 14px;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            background: var(--bg-light);
+            font-weight: 700;
+            cursor: pointer;
+            color: var(--primary);
+        }
+
+        .modal-nav button:hover {
+            border-color: var(--accent);
+        }
+
+        /* =========================================
            Footer
            ========================================= */
         footer {
@@ -1077,7 +1467,8 @@
 
             .hero-grid,
             .profile-card,
-            .booking-grid {
+            .booking-grid,
+            .interactive-extras {
                 grid-template-columns: 1fr;
             }
 
@@ -1098,7 +1489,8 @@
 
             .services-grid,
             .pricing-grid,
-            .form-grid {
+            .form-grid,
+            .gallery-grid {
                 grid-template-columns: 1fr;
             }
 
@@ -1124,7 +1516,7 @@
 
     <!-- ==================== EXCLUSIVE LOCATION BANNER ==================== -->
     <div class="top-announcement">
-        ⚡ Services Available Exclusively in Safdarjung, Delhi (PIN Code: 110029) &bull; Owner: Gurbhej Singh &bull; Call: 8505927224
+        ⚡ Services Available Exclusively in Safdarjung, New Delhi (PIN Code: 110029) &bull; Owner: Gurbhej Singh &bull; Call: 8505927224
     </div>
 
     <!-- ==================== HEADER ==================== -->
@@ -1148,8 +1540,9 @@
             </button>
 
             <ul class="nav-links" id="navLinks">
-                <li><a href="#services">Services</a></li>
-                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#residential">Residential</a></li>
+                <li><a href="#commercial">Commercial</a></li>
+                <li><a href="#pricing">Pricing (₹349+)</a></li>
                 <li><a href="#service-area">Safdarjung (110029)</a></li>
                 <li><a href="#owner">Gurbhej Singh</a></li>
                 <li><a href="#booking">Book Now</a></li>
@@ -1175,10 +1568,10 @@
                             <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
                             <circle cx="12" cy="10" r="3"></circle>
                         </svg>
-                        Exclusively in Safdarjung, Delhi (PIN Code: 110029)
+                        Exclusively in Safdarjung, New Delhi (PIN: 110029)
                     </div>
                     <h1>Trusted Electrical Care by <span>Mannat Electrician</span></h1>
-                    <p class="hero-lead">Led by <strong>Gurbhej Singh</strong>, we provide dedicated residential and commercial electrical solutions exclusively for homes, offices, and shops in <strong>Safdarjung, Delhi (110029)</strong>.</p>
+                    <p class="hero-lead">Led by <strong>Gurbhej Singh</strong>, we deliver reliable residential and commercial electrical repairs, wiring, appliance installation, and maintenance in <strong>Safdarjung, New Delhi (110029)</strong> — starting at <strong>₹349 onwards</strong>.</p>
 
                     <div class="hero-cta-box">
                         <div class="cta-btn-row">
@@ -1200,7 +1593,7 @@
                                 <line x1="8" y1="2" x2="8" y2="6"></line>
                                 <line x1="3" y1="10" x2="21" y2="10"></line>
                             </svg>
-                            Option Available: 1-Day Advance Booking (Base Visit Charge ₹200)
+                            1-Day Advance Booking Required &bull; Transparent Pricing (₹349 onwards)
                         </div>
                     </div>
                 </div>
@@ -1214,7 +1607,7 @@
                         </svg>
                         Verify Service Area (PIN: 110029)
                     </h2>
-                    <p>Our services are strictly limited to <strong>Safdarjung, Delhi (110029)</strong>. Enter your PIN code or Safdarjung block to confirm.</p>
+                    <p>Our services are strictly limited to <strong>Safdarjung, New Delhi (110029)</strong>. Enter your PIN code or Safdarjung block to confirm.</p>
 
                     <form class="pin-form" id="pinCheckForm">
                         <input type="text" id="pinInput" placeholder="Enter PIN (110029) or Safdarjung" aria-label="Enter PIN code or locality" required>
@@ -1226,15 +1619,15 @@
                     <div class="exclusive-facts">
                         <div>
                             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                            Exclusive Coverage: Safdarjung, Delhi (110029)
+                            Service Area: Safdarjung, New Delhi (110029)
                         </div>
                         <div>
                             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                            Residential &amp; Commercial Specialists
+                            Transparent Tiered Pricing (₹349 onwards)
                         </div>
                         <div>
                             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                            Transparent Pricing &amp; 1-Day Advance Booking
+                            Mandatory 1-Day Advance Booking Policy
                         </div>
                     </div>
                 </div>
@@ -1245,12 +1638,12 @@
         <section id="services" class="section services-section">
             <div class="container">
                 <div class="section-header">
-                    <span class="section-badge">Service Breakdown</span>
-                    <h2 class="section-title">Detailed Residential &amp; Commercial Services</h2>
-                    <p class="section-subtitle">Comprehensive electrical installations, upgrades, and fault repairs executed with high-grade materials and strict safety standards in Safdarjung, Delhi (110029).</p>
+                    <span class="section-badge">Services &amp; Tier Pricing</span>
+                    <h2 class="section-title">Residential &amp; Commercial Electrical Services</h2>
+                    <p class="section-subtitle">Explore our service tiers with transparent starting prices displayed below every tier (₹349 onwards), plus interactive project galleries and FAQs.</p>
                 </div>
 
-                <!-- Residential Services Breakdown -->
+                <!-- ==================== RESIDENTIAL BLOCK ==================== -->
                 <div id="residential" class="service-block">
                     <div class="category-header">
                         <div class="category-title">
@@ -1262,73 +1655,203 @@
                             </div>
                             <h3>Residential Electrical Services</h3>
                         </div>
-                        <span class="category-pill">Homes, Apartments &amp; Builder Floors</span>
+                        <span class="category-pill">Homes, Flats &amp; Builder Floors</span>
                     </div>
 
                     <div class="services-grid">
                         <div class="service-card">
-                            <h4><span class="service-dot"></span>Complete Home Wiring &amp; Rewiring</h4>
-                            <p>Safe wiring solutions for new renovations, floor extensions, and aging residential electrical lines.</p>
+                            <h4><span class="service-dot"></span>Fault Finding &amp; Minor Repairs</h4>
+                            <p>Fast diagnosis and safe fixing of tripping breakers, loose sockets, and home earthing issues.</p>
                             <ul class="service-breakdown">
-                                <li>Concealed PVC conduit &amp; open casing wiring</li>
-                                <li>Replacement of brittle or burnt copper wires</li>
-                                <li>Room-by-room circuit separation &amp; labeling</li>
+                                <li>Short-circuit &amp; tripping MCB tracing</li>
+                                <li>Switch, socket &amp; regulator replacement</li>
+                                <li>Domestic copper/GI earthing inspection</li>
                             </ul>
+                            <div class="tier-price-bar">
+                                <div class="tier-price-info">
+                                    <span>Tier Starting Price</span>
+                                    <strong>₹349 onwards</strong>
+                                </div>
+                                <a href="#booking" class="tier-book-btn" data-select-service="Residential - Fault Finding & Repairs (₹349 onwards)">Book Tier &rarr;</a>
+                            </div>
+                        </div>
+
+                        <div class="service-card">
+                            <h4><span class="service-dot"></span>Lighting, Fans &amp; Appliance Setup</h4>
+                            <p>Clean, level mounting and power connections for everyday interior and exterior fixtures.</p>
+                            <ul class="service-breakdown">
+                                <li>Ceiling fans, exhaust fans &amp; chandeliers</li>
+                                <li>LED panels, strip &amp; balcony lighting</li>
+                                <li>AC, geyser &amp; chimney 16A/25A points</li>
+                            </ul>
+                            <div class="tier-price-bar">
+                                <div class="tier-price-info">
+                                    <span>Tier Starting Price</span>
+                                    <strong>₹349 onwards</strong>
+                                </div>
+                                <a href="#booking" class="tier-book-btn" data-select-service="Residential - Lighting, Fans & Appliances (₹349 onwards)">Book Tier &rarr;</a>
+                            </div>
                         </div>
 
                         <div class="service-card">
                             <h4><span class="service-dot"></span>MCB, RCCB &amp; Distribution Boards</h4>
-                            <p>Protect your home appliances and family from short circuits, overloads, and current leakage.</p>
+                            <p>Protect home appliances and family from electrical overloads and current leakage.</p>
                             <ul class="service-breakdown">
-                                <li>MCB &amp; Isolator box installation and upgrades</li>
+                                <li>MCB &amp; Isolator distribution box setup</li>
                                 <li>RCCB / ELCB shock-protection installation</li>
-                                <li>Main line load balancing &amp; sub-meter fitting</li>
+                                <li>Load balancing &amp; sub-meter fitting</li>
                             </ul>
+                            <div class="tier-price-bar">
+                                <div class="tier-price-info">
+                                    <span>Tier Starting Price</span>
+                                    <strong>₹499 onwards</strong>
+                                </div>
+                                <a href="#booking" class="tier-book-btn" data-select-service="Residential - MCB & Distribution Boards (₹499 onwards)">Book Tier &rarr;</a>
+                            </div>
                         </div>
 
                         <div class="service-card">
                             <h4><span class="service-dot"></span>Inverter, UPS &amp; Backup Wiring</h4>
-                            <p>Reliable power backup integration for uninterrupted lighting, fans, and Wi-Fi routers.</p>
+                            <p>Reliable backup integration for uninterrupted fans, lighting, and home Wi-Fi routers.</p>
                             <ul class="service-breakdown">
-                                <li>Single &amp; double battery inverter installation</li>
-                                <li>Dedicated inverter phase wiring across rooms</li>
-                                <li>Automatic changeover switch setup</li>
+                                <li>Single &amp; double battery inverter setup</li>
+                                <li>Dedicated inverter phase wiring</li>
+                                <li>Manual &amp; automatic changeover switches</li>
                             </ul>
+                            <div class="tier-price-bar">
+                                <div class="tier-price-info">
+                                    <span>Tier Starting Price</span>
+                                    <strong>₹599 onwards</strong>
+                                </div>
+                                <a href="#booking" class="tier-book-btn" data-select-service="Residential - Inverter & Backup Wiring (₹599 onwards)">Book Tier &rarr;</a>
+                            </div>
                         </div>
 
                         <div class="service-card">
-                            <h4><span class="service-dot"></span>Lighting, Fans &amp; Modular Switches</h4>
-                            <p>Clean, damage-free mounting and electrical connections for interior and exterior fixtures.</p>
+                            <h4><span class="service-dot"></span>Heavy Appliance Dedicated Lines</h4>
+                            <p>Dedicated high-ampere circuits engineered for heavy domestic appliances.</p>
                             <ul class="service-breakdown">
-                                <li>Ceiling fans, exhaust fans &amp; chandelier fitting</li>
-                                <li>LED false-ceiling panels, rope &amp; garden lights</li>
-                                <li>Modular switchboard &amp; dimmer replacement</li>
+                                <li>Split/Window AC starter &amp; stabilizer setup</li>
+                                <li>Dedicated kitchen oven &amp; dishwasher lines</li>
+                                <li>Fire-retardant FRLS copper cabling</li>
                             </ul>
+                            <div class="tier-price-bar">
+                                <div class="tier-price-info">
+                                    <span>Tier Starting Price</span>
+                                    <strong>₹499 onwards</strong>
+                                </div>
+                                <a href="#booking" class="tier-book-btn" data-select-service="Residential - Heavy Appliance Lines (₹499 onwards)">Book Tier &rarr;</a>
+                            </div>
                         </div>
 
                         <div class="service-card">
-                            <h4><span class="service-dot"></span>Heavy Appliance Power Points</h4>
-                            <p>Dedicated high-ampere lines engineered to handle heavy domestic appliance loads safely.</p>
+                            <h4><span class="service-dot"></span>Full House Wiring &amp; Rewiring</h4>
+                            <p>Complete concealed or surface wiring for renovations, builder floors, and aging flats.</p>
                             <ul class="service-breakdown">
-                                <li>16A / 25A sockets for AC, geyser &amp; microwave</li>
-                                <li>Dedicated AC starter &amp; stabilizer connections</li>
-                                <li>RO, washing machine &amp; kitchen chimney points</li>
+                                <li>Concealed PVC conduit &amp; casing wiring</li>
+                                <li>Replacement of brittle or burnt wires</li>
+                                <li>Room-by-room circuit labeling</li>
                             </ul>
+                            <div class="tier-price-bar">
+                                <div class="tier-price-info">
+                                    <span>Tier Starting Price</span>
+                                    <strong>₹1,499 onwards</strong>
+                                </div>
+                                <a href="#booking" class="tier-book-btn" data-select-service="Residential - House Wiring & Rewiring (₹1,499 onwards)">Book Tier &rarr;</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Interactive Gallery & Accordion for Residential -->
+                    <div class="interactive-extras">
+                        <!-- Residential Interactive Gallery -->
+                        <div class="extras-box">
+                            <div class="extras-heading">
+                                <h4>
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D97706" stroke-width="2.5"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+                                    Residential Work Gallery
+                                </h4>
+                                <span class="extras-hint">Click to Inspect</span>
+                            </div>
+                            <div class="gallery-grid">
+                                <button type="button" class="gallery-item" data-gallery-index="0">
+                                    <div class="gallery-thumb">
+                                        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"></rect><line x1="9" y1="3" x2="9" y2="21"></line><line x1="15" y1="3" x2="15" y2="21"></line></svg>
+                                        <span class="gallery-zoom-badge">View</span>
+                                    </div>
+                                    <div class="gallery-caption">
+                                        <strong>MCB Safety Board</strong>
+                                        <span>Safdarjung Enclave</span>
+                                    </div>
+                                </button>
+
+                                <button type="button" class="gallery-item" data-gallery-index="1">
+                                    <div class="gallery-thumb">
+                                        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 18h6"></path><path d="M10 22h4"></path><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"></path></svg>
+                                        <span class="gallery-zoom-badge">View</span>
+                                    </div>
+                                    <div class="gallery-caption">
+                                        <strong>LED &amp; Chandelier Setup</strong>
+                                        <span>SDA Builder Floor</span>
+                                    </div>
+                                </button>
+
+                                <button type="button" class="gallery-item" data-gallery-index="2">
+                                    <div class="gallery-thumb">
+                                        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="1" y="6" width="18" height="12" rx="2"></rect><line x1="23" y1="13" x2="23" y2="11"></line><polygon points="11 9 7 13 10 13 9 16 13 12 10 12 11 9"></polygon></svg>
+                                        <span class="gallery-zoom-badge">View</span>
+                                    </div>
+                                    <div class="gallery-caption">
+                                        <strong>Inverter Backup Line</strong>
+                                        <span>Safdarjung (110029)</span>
+                                    </div>
+                                </button>
+                            </div>
                         </div>
 
-                        <div class="service-card">
-                            <h4><span class="service-dot"></span>Fault Finding &amp; Home Earthing</h4>
-                            <p>Accurate root-cause troubleshooting for recurring electrical disturbances and shock hazards.</p>
-                            <ul class="service-breakdown">
-                                <li>Tripping breaker &amp; short-circuit tracing</li>
-                                <li>Voltage fluctuation &amp; loose neutral repair</li>
-                                <li>Domestic copper/GI earthing pit testing</li>
-                            </ul>
+                        <!-- Residential Interactive Accordion -->
+                        <div class="extras-box">
+                            <div class="extras-heading">
+                                <h4>
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D97706" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+                                    Residential Service FAQs
+                                </h4>
+                                <span class="extras-hint">Expand Details</span>
+                            </div>
+                            <div class="accordion-list">
+                                <div class="accordion-item">
+                                    <button type="button" class="accordion-trigger" aria-expanded="true">
+                                        <span>What is covered in the ₹349 starting tier?</span>
+                                        <svg class="accordion-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                                    </button>
+                                    <div class="accordion-content open">
+                                        It covers full fault inspection, minor switch/socket repairs, regulator replacement, or single-fixture fitting within Safdarjung (110029). Any spare parts or branded switches are billed separately at actuals.
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <button type="button" class="accordion-trigger" aria-expanded="false">
+                                        <span>Do you use fire-safe branded wires for home rewiring?</span>
+                                        <svg class="accordion-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                                    </button>
+                                    <div class="accordion-content">
+                                        Yes. Gurbhej Singh recommends and works with FRLS (Flame Retardant Low Smoke) copper cables (e.g., Havells, Polycab, Finolex) and ISI-certified MCB/RCCB switchgear. You may supply materials or request procurement at actual bill value.
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <button type="button" class="accordion-trigger" aria-expanded="false">
+                                        <span>How early should I book a residential visit?</span>
+                                        <svg class="accordion-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                                    </button>
+                                    <div class="accordion-content">
+                                        All residential appointments require at least 1-day advance booking so we can allocate dedicated time and tools for your Safdarjung (110029) address.
+                                    </div>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
 
-                <!-- Commercial Services Breakdown -->
+                <!-- ==================== COMMERCIAL BLOCK ==================== -->
                 <div id="commercial" class="service-block">
                     <div class="category-header">
                         <div class="category-title">
@@ -1347,43 +1870,71 @@
 
                     <div class="services-grid">
                         <div class="service-card">
-                            <h4><span class="service-dot"></span>Three-Phase Panels &amp; Load Setup</h4>
-                            <p>Heavy-duty power distribution for commercial spaces with high equipment demand.</p>
+                            <h4><span class="service-dot"></span>Shop &amp; Office Quick Repairs</h4>
+                            <p>Prompt troubleshooting for commercial sockets, lighting ballasts, and tripped office circuits.</p>
                             <ul class="service-breakdown">
-                                <li>3-phase distribution board &amp; busbar wiring</li>
-                                <li>Phase balancing to prevent tripping</li>
-                                <li>Commercial sub-meter &amp; main switch setup</li>
+                                <li>Workspace socket &amp; switchboard repair</li>
+                                <li>Reception &amp; cabin fixture replacement</li>
+                                <li>Commercial circuit fault tracing</li>
                             </ul>
+                            <div class="tier-price-bar">
+                                <div class="tier-price-info">
+                                    <span>Tier Starting Price</span>
+                                    <strong>₹349 onwards</strong>
+                                </div>
+                                <a href="#booking" class="tier-book-btn" data-select-service="Commercial - Quick Repairs & Fixtures (₹349 onwards)">Book Tier &rarr;</a>
+                            </div>
                         </div>
 
                         <div class="service-card">
-                            <h4><span class="service-dot"></span>Office Workstation &amp; IT Power</h4>
-                            <p>Organized power delivery for desks, computers, printers, and networking cabinets.</p>
-                            <ul class="service-breakdown">
-                                <li>Under-desk power boxes &amp; UPS circuits</li>
-                                <li>Dedicated server rack &amp; router power lines</li>
-                                <li>Concealed floor raceway &amp; wall trunking</li>
-                            </ul>
-                        </div>
-
-                        <div class="service-card">
-                            <h4><span class="service-dot"></span>Retail Shop &amp; Signage Lighting</h4>
-                            <p>Bright, energy-efficient illumination designed for showrooms, boutiques, and clinics.</p>
+                            <h4><span class="service-dot"></span>Retail &amp; Signage Lighting</h4>
+                            <p>Bright, energy-efficient illumination tailored for showrooms, boutiques, and clinics.</p>
                             <ul class="service-breakdown">
                                 <li>Track lights, spotlights &amp; display LED strips</li>
                                 <li>Outdoor glow-signboard timers &amp; wiring</li>
                                 <li>Reception &amp; waiting-area lighting setups</li>
                             </ul>
+                            <div class="tier-price-bar">
+                                <div class="tier-price-info">
+                                    <span>Tier Starting Price</span>
+                                    <strong>₹499 onwards</strong>
+                                </div>
+                                <a href="#booking" class="tier-book-btn" data-select-service="Commercial - Retail & Signage Lighting (₹499 onwards)">Book Tier &rarr;</a>
+                            </div>
                         </div>
 
                         <div class="service-card">
-                            <h4><span class="service-dot"></span>New Commercial Fit-Outs</h4>
-                            <p>Complete end-to-end electrical execution for newly rented commercial properties.</p>
+                            <h4><span class="service-dot"></span>Office Workstation &amp; IT Power</h4>
+                            <p>Organized power delivery for desks, computers, printers, and networking racks.</p>
                             <ul class="service-breakdown">
-                                <li>Full shop, salon, cafe &amp; clinic wiring</li>
-                                <li>AC cassette/split power circuit installation</li>
-                                <li>Emergency exit &amp; safety lighting points</li>
+                                <li>Under-desk power boxes &amp; UPS circuits</li>
+                                <li>Dedicated server rack &amp; router power lines</li>
+                                <li>Concealed floor raceway &amp; wall trunking</li>
                             </ul>
+                            <div class="tier-price-bar">
+                                <div class="tier-price-info">
+                                    <span>Tier Starting Price</span>
+                                    <strong>₹699 onwards</strong>
+                                </div>
+                                <a href="#booking" class="tier-book-btn" data-select-service="Commercial - Workstation & IT Power (₹699 onwards)">Book Tier &rarr;</a>
+                            </div>
+                        </div>
+
+                        <div class="service-card">
+                            <h4><span class="service-dot"></span>Three-Phase Panels &amp; Load Setup</h4>
+                            <p>Heavy-duty power distribution for commercial spaces with high equipment demand.</p>
+                            <ul class="service-breakdown">
+                                <li>3-phase distribution board &amp; busbar wiring</li>
+                                <li>Phase balancing to prevent frequent tripping</li>
+                                <li>Commercial sub-meter &amp; main switch setup</li>
+                            </ul>
+                            <div class="tier-price-bar">
+                                <div class="tier-price-info">
+                                    <span>Tier Starting Price</span>
+                                    <strong>₹999 onwards</strong>
+                                </div>
+                                <a href="#booking" class="tier-book-btn" data-select-service="Commercial - Three-Phase Panels & Load (₹999 onwards)">Book Tier &rarr;</a>
+                            </div>
                         </div>
 
                         <div class="service-card">
@@ -1394,16 +1945,118 @@
                                 <li>High-capacity commercial UPS wiring</li>
                                 <li>Essential vs. non-essential load segregation</li>
                             </ul>
+                            <div class="tier-price-bar">
+                                <div class="tier-price-info">
+                                    <span>Tier Starting Price</span>
+                                    <strong>₹899 onwards</strong>
+                                </div>
+                                <a href="#booking" class="tier-book-btn" data-select-service="Commercial - UPS & DG Changeover (₹899 onwards)">Book Tier &rarr;</a>
+                            </div>
                         </div>
 
                         <div class="service-card">
-                            <h4><span class="service-dot"></span>Preventive Safety Maintenance</h4>
-                            <p>Scheduled inspections to avoid sudden downtime and electrical fire risks.</p>
+                            <h4><span class="service-dot"></span>Preventive Safety &amp; Fit-Outs</h4>
+                            <p>Scheduled inspections and end-to-end commercial wiring for newly leased shops &amp; clinics.</p>
                             <ul class="service-breakdown">
+                                <li>Full shop, salon, cafe &amp; clinic fit-outs</li>
                                 <li>Panel tightening &amp; overheating checks</li>
-                                <li>Load testing &amp; commercial earthing audit</li>
-                                <li>Scheduled 1-day advance upkeep visits</li>
+                                <li>Scheduled commercial earthing audits</li>
                             </ul>
+                            <div class="tier-price-bar">
+                                <div class="tier-price-info">
+                                    <span>Tier Starting Price</span>
+                                    <strong>₹799 onwards</strong>
+                                </div>
+                                <a href="#booking" class="tier-book-btn" data-select-service="Commercial - Preventive Maintenance & Fit-Outs (₹799 onwards)">Book Tier &rarr;</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Interactive Gallery & Accordion for Commercial -->
+                    <div class="interactive-extras">
+                        <!-- Commercial Interactive Gallery -->
+                        <div class="extras-box">
+                            <div class="extras-heading">
+                                <h4>
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D97706" stroke-width="2.5"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+                                    Commercial Work Gallery
+                                </h4>
+                                <span class="extras-hint">Click to Inspect</span>
+                            </div>
+                            <div class="gallery-grid">
+                                <button type="button" class="gallery-item" data-gallery-index="3">
+                                    <div class="gallery-thumb">
+                                        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="2" width="16" height="20" rx="2"></rect><line x1="8" y1="6" x2="16" y2="6"></line><line x1="8" y1="10" x2="16" y2="10"></line><line x1="8" y1="14" x2="12" y2="14"></line></svg>
+                                        <span class="gallery-zoom-badge">View</span>
+                                    </div>
+                                    <div class="gallery-caption">
+                                        <strong>3-Phase Clinic Panel</strong>
+                                        <span>SDA Commercial Complex</span>
+                                    </div>
+                                </button>
+
+                                <button type="button" class="gallery-item" data-gallery-index="4">
+                                    <div class="gallery-thumb">
+                                        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                                        <span class="gallery-zoom-badge">View</span>
+                                    </div>
+                                    <div class="gallery-caption">
+                                        <strong>Showroom Track Lights</strong>
+                                        <span>Safdarjung Market</span>
+                                    </div>
+                                </button>
+
+                                <button type="button" class="gallery-item" data-gallery-index="5">
+                                    <div class="gallery-thumb">
+                                        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="20" height="14" rx="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                                        <span class="gallery-zoom-badge">View</span>
+                                    </div>
+                                    <div class="gallery-caption">
+                                        <strong>Office UPS Trunking</strong>
+                                        <span>Safdarjung Enclave</span>
+                                    </div>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Commercial Interactive Accordion -->
+                        <div class="extras-box">
+                            <div class="extras-heading">
+                                <h4>
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D97706" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+                                    Commercial Service FAQs
+                                </h4>
+                                <span class="extras-hint">Expand Details</span>
+                            </div>
+                            <div class="accordion-list">
+                                <div class="accordion-item">
+                                    <button type="button" class="accordion-trigger" aria-expanded="true">
+                                        <span>Can work be scheduled outside business hours?</span>
+                                        <svg class="accordion-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                                    </button>
+                                    <div class="accordion-content open">
+                                        Yes. Offices, clinics, and retail shops in Safdarjung (110029) can book early-morning or evening slots (1 day in advance) so customer operations are not disrupted.
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <button type="button" class="accordion-trigger" aria-expanded="false">
+                                        <span>Do you handle 3-phase load balancing for clinics &amp; salons?</span>
+                                        <svg class="accordion-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                                    </button>
+                                    <div class="accordion-content">
+                                        Yes. We measure phase loads across ACs, dental/medical equipment, and lighting to redistribute circuits evenly and eliminate main-breaker tripping.
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <button type="button" class="accordion-trigger" aria-expanded="false">
+                                        <span>How are commercial maintenance estimates prepared?</span>
+                                        <svg class="accordion-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                                    </button>
+                                    <div class="accordion-content">
+                                        Entry-level inspection &amp; quick fixes start at ₹349 onwards. For larger shop fit-outs or panel upgrades, Gurbhej Singh provides a clear upfront labor &amp; material quote before starting.
+                                    </div>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -1415,8 +2068,8 @@
             <div class="container">
                 <div class="section-header">
                     <span class="section-badge">Clear &amp; Honest Rates</span>
-                    <h2 class="section-title">Transparent Pricing &amp; Booking Terms</h2>
-                    <p class="section-subtitle">No hidden fees. Every customer in Safdarjung, Delhi (110029) receives clear upfront pricing before work begins.</p>
+                    <h2 class="section-title">Transparent Pricing &amp; Booking Policy</h2>
+                    <p class="section-subtitle">No hidden charges. Every residential and commercial tier displays clear upfront starting rates from <strong>₹349 onwards</strong>.</p>
                 </div>
 
                 <!-- Highlight Pricing Cards -->
@@ -1428,20 +2081,9 @@
                                 <path d="M6 13l8.5 8"></path><path d="M6 13h3a4 4 0 0 0 0-8"></path>
                             </svg>
                         </div>
-                        <div class="price-amount">₹200</div>
-                        <h3>Base Service Charge</h3>
-                        <p>Standard visit &amp; fault inspection charge during regular daytime hours (8:00 AM – 8:00 PM).</p>
-                    </div>
-
-                    <div class="price-card">
-                        <div class="price-icon">
-                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-                                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-                            </svg>
-                        </div>
-                        <div class="price-amount">₹800 – ₹2,000</div>
-                        <h3>Late-Night Service Fee</h3>
-                        <p>After-hours callout fee for late-night slots (after 8:00 PM), depending on time and complexity.</p>
+                        <div class="price-amount">₹349 onwards</div>
+                        <h3>Standard Service Tiers</h3>
+                        <p>Diagnostic checks, minor electrical repairs, switchboard fixes, and single fixture fittings starting at just ₹349.</p>
                     </div>
 
                     <div class="price-card">
@@ -1455,7 +2097,18 @@
                         </div>
                         <div class="price-amount">1 Day Prior</div>
                         <h3>1-Day Advance Booking</h3>
-                        <p>Appointments are scheduled at least <strong>1 day in advance</strong> to ensure punctual arrival in Safdarjung (110029).</p>
+                        <p>All appointments must be scheduled <strong>at least 1 day in advance</strong> for guaranteed arrival in Safdarjung (110029).</p>
+                    </div>
+
+                    <div class="price-card">
+                        <div class="price-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                            </svg>
+                        </div>
+                        <div class="price-amount">Upfront Quote</div>
+                        <h3>Zero Hidden Charges</h3>
+                        <p>Exact labor &amp; branded material estimates are confirmed transparently with you before any major work starts.</p>
                     </div>
                 </div>
 
@@ -1464,31 +2117,31 @@
                     <table class="pricing-table">
                         <thead>
                             <tr>
-                                <th>Pricing Component</th>
-                                <th>Details &amp; Coverage</th>
-                                <th>Charge</th>
+                                <th>Service Tier</th>
+                                <th>Scope Covered in Safdarjung, New Delhi (110029)</th>
+                                <th>Transparent Rate</th>
                             </tr>
                         </thead>
                         <tbody>
                             <tr>
-                                <td><strong>Daytime Visit &amp; Inspection</strong></td>
-                                <td>On-site diagnosis &amp; minor check within Safdarjung, Delhi (110029)</td>
-                                <td class="rate-val">₹200 Base Charge</td>
+                                <td><strong>Fault Finding, Switches &amp; Minor Repairs</strong></td>
+                                <td>Tripping MCB checks, socket/regulator replacement, fan/light installation</td>
+                                <td class="rate-val">₹349 onwards</td>
                             </tr>
                             <tr>
-                                <td><strong>Late-Night / After-Hours Visit</strong></td>
-                                <td>Scheduled late-night electrical support (after 8:00 PM)</td>
-                                <td class="rate-val">₹800 – ₹2,000</td>
+                                <td><strong>MCB Box, Appliance Lines &amp; Retail Lighting</strong></td>
+                                <td>AC/Geyser 16A points, MCB/RCCB setup, showroom track &amp; display lights</td>
+                                <td class="rate-val">₹499 onwards</td>
                             </tr>
                             <tr>
-                                <td><strong>Repair / Installation Labor</strong></td>
-                                <td>Quoted transparently on-site before work starts based on scope</td>
-                                <td class="rate-val">Upfront Estimate</td>
+                                <td><strong>Inverter Setup, Office IT &amp; Maintenance</strong></td>
+                                <td>Inverter phase wiring, workstation power trunking, preventive safety audit</td>
+                                <td class="rate-val">₹599 – ₹799 onwards</td>
                             </tr>
                             <tr>
-                                <td><strong>Wires, Switches &amp; Spare Parts</strong></td>
-                                <td>Branded electrical materials (client-supplied or billed at actuals)</td>
-                                <td class="rate-val">Actuals / As Per Bill</td>
+                                <td><strong>3-Phase Panels, Changeover &amp; Rewiring</strong></td>
+                                <td>Three-phase commercial panels, DG changeover, full house/shop rewiring</td>
+                                <td class="rate-val">₹899 – ₹1,499 onwards</td>
                             </tr>
                         </tbody>
                     </table>
@@ -1497,22 +2150,22 @@
                 <!-- Prominent CTA Paired with 1-Day Advance Booking -->
                 <div class="pricing-cta-banner">
                     <div class="pricing-cta-info">
-                        <h3>Ready to Schedule Your Electrical Work in Safdarjung (110029)?</h3>
-                        <p>Select our <strong>1-Day Advance Booking</strong> option to reserve your preferred daytime or late-night slot with Gurbhej Singh.</p>
+                        <h3>Ready to Book in Safdarjung, New Delhi (110029)?</h3>
+                        <p>Reserve your slot using our <strong>1-Day Advance Booking</strong> form with transparent rates starting at ₹349 onwards.</p>
                     </div>
                     <div class="pricing-cta-actions">
-                        <a href="#booking" class="btn btn-cta-hero" id="pricingBookingCta">
+                        <a href="#booking" class="btn btn-cta-hero">
                             FOR BOOKING CLICK HERE
                         </a>
                         <span class="advance-option-tag" style="background: rgba(16, 185, 129, 0.2);">
-                            ✓ 1-Day Advance Booking Option
+                            ✓ 1-Day Advance Booking Policy
                         </span>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- ==================== EXCLUSIVE SERVICE AREA SECTION ==================== -->
+        <!-- ==================== EXCLUSIVE SERVICE AREA SECTION (SAFDARJUNG 110029) ==================== -->
         <section id="service-area" class="exclusive-area-section">
             <div class="container">
                 <div class="area-card">
@@ -1523,13 +2176,19 @@
                         </svg>
                         PIN CODE: 110029 ONLY
                     </div>
-                    <h2>Services Available Exclusively in <span>Safdarjung, Delhi (110029)</span></h2>
-                    <p>To maintain punctual arrival times and personalized service quality, Mannat Electrician operates <strong>exclusively within Safdarjung, New Delhi (PIN code 110029)</strong>. Requests outside PIN code 110029 are not serviced.</p>
-                    <div class="safdarjung-tags">
-                        <span class="safdarjung-tag">Safdarjung Enclave (110029)</span>
-                        <span class="safdarjung-tag">Safdarjung Development Area / SDA (110029)</span>
-                        <span class="safdarjung-tag">Safdarjung Residential Blocks</span>
-                        <span class="safdarjung-tag">Safdarjung Commercial Markets</span>
+                    <h2>Services Available Exclusively in <span>Safdarjung, New Delhi (110029)</span></h2>
+                    <p>Select your Safdarjung block below to confirm active coverage and pre-fill your 1-day advance booking address.</p>
+
+                    <div class="safdarjung-tags" id="safdarjungTags">
+                        <button type="button" class="safdarjung-tag active" data-block="Safdarjung Enclave (110029)">Safdarjung Enclave (110029)</button>
+                        <button type="button" class="safdarjung-tag" data-block="Safdarjung Development Area / SDA (110029)">Safdarjung Development Area / SDA (110029)</button>
+                        <button type="button" class="safdarjung-tag" data-block="Safdarjung Residential Blocks (110029)">Safdarjung Residential Blocks</button>
+                        <button type="button" class="safdarjung-tag" data-block="Safdarjung Commercial Markets (110029)">Safdarjung Commercial Markets</button>
+                    </div>
+
+                    <div class="area-selected-note">
+                        <span id="areaStatusText">Selected Zone: <strong style="color:#FBBF24;">Safdarjung Enclave (110029)</strong> — Active 1-day advance coverage.</span>
+                        <a href="#booking" class="btn btn-primary" id="areaBookBtn" style="padding: 9px 16px; font-size: 0.85rem;">Book in This Zone</a>
                     </div>
                 </div>
             </div>
@@ -1546,8 +2205,8 @@
                     </div>
                     <div class="profile-right">
                         <span class="section-badge" style="align-self: flex-start;">Meet the Owner</span>
-                        <h2>Dedicated Craftsmanship in Safdarjung, Delhi</h2>
-                        <p><strong>Gurbhej Singh</strong> personally oversees every residential and commercial job taken by Mannat Electrician. Known across <strong>Safdarjung (110029)</strong> for accurate troubleshooting, clean wiring work, and honest pricing, Gurbhej ensures every installation meets strict safety standards.</p>
+                        <h2>Dedicated Craftsmanship in Safdarjung, New Delhi</h2>
+                        <p><strong>Gurbhej Singh</strong> personally oversees every residential and commercial job taken by Mannat Electrician. Known across <strong>Safdarjung (110029)</strong> for accurate fault tracing, neat wiring work, and transparent pricing (₹349 onwards), Gurbhej ensures every installation meets strict safety standards.</p>
 
                         <div class="profile-actions">
                             <div class="phone-box">
@@ -1588,22 +2247,22 @@
                             <li>
                                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2.5" style="flex-shrink:0;"><polyline points="20 6 9 17 4 12"></polyline></svg>
                                 <div>
-                                    <strong>Exclusive Area: Safdarjung, Delhi (110029)</strong>
+                                    <strong>Exclusive Area: Safdarjung, New Delhi (110029)</strong>
                                     Only addresses within PIN code 110029 are eligible.
                                 </div>
                             </li>
                             <li>
                                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2.5" style="flex-shrink:0;"><polyline points="20 6 9 17 4 12"></polyline></svg>
                                 <div>
-                                    <strong>1-Day Advance Booking</strong>
+                                    <strong>1-Day Advance Booking Policy</strong>
                                     Appointments must be booked at least 1 day ahead (earliest date: tomorrow).
                                 </div>
                             </li>
                             <li>
                                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2.5" style="flex-shrink:0;"><polyline points="20 6 9 17 4 12"></polyline></svg>
                                 <div>
-                                    <strong>Transparent Pricing</strong>
-                                    ₹200 base charge (daytime) | ₹800 – ₹2,000 (late-night).
+                                    <strong>Transparent Pricing: ₹349 onwards</strong>
+                                    Clear tier pricing with upfront final estimates before major work begins.
                                 </div>
                             </li>
                             <li>
@@ -1632,7 +2291,7 @@
 
                             <div class="form-grid">
                                 <div class="form-group">
-                                    <label for="custAddress">Address in Safdarjung, Delhi *</label>
+                                    <label for="custAddress">Address in Safdarjung, New Delhi *</label>
                                     <input type="text" id="custAddress" placeholder="House/Flat No., Block, Safdarjung" required>
                                 </div>
                                 <div class="form-group">
@@ -1644,37 +2303,37 @@
 
                             <div class="form-grid">
                                 <div class="form-group">
-                                    <label for="serviceType">Service Category *</label>
+                                    <label for="serviceType">Service Tier *</label>
                                     <select id="serviceType" required>
-                                        <option value="Residential - Wiring / MCB / Inverter">Residential: Wiring, MCB &amp; Inverter</option>
-                                        <option value="Residential - Appliance / Lights / Fault">Residential: Appliance, Lights &amp; Faults</option>
-                                        <option value="Commercial - 3-Phase / Office Wiring">Commercial: 3-Phase &amp; Office Wiring</option>
-                                        <option value="Commercial - Shop / Signage / Maintenance">Commercial: Shop, Signage &amp; Maintenance</option>
+                                        <option value="Residential - Fault Finding & Repairs (₹349 onwards)">Residential: Fault Finding &amp; Repairs (₹349 onwards)</option>
+                                        <option value="Residential - Lighting, Fans & Appliances (₹349 onwards)">Residential: Lighting, Fans &amp; Appliances (₹349 onwards)</option>
+                                        <option value="Residential - MCB & Distribution Boards (₹499 onwards)">Residential: MCB &amp; Distribution Boards (₹499 onwards)</option>
+                                        <option value="Residential - Heavy Appliance Lines (₹499 onwards)">Residential: Heavy Appliance Lines (₹499 onwards)</option>
+                                        <option value="Residential - Inverter & Backup Wiring (₹599 onwards)">Residential: Inverter &amp; Backup Wiring (₹599 onwards)</option>
+                                        <option value="Residential - House Wiring & Rewiring (₹1,499 onwards)">Residential: House Wiring &amp; Rewiring (₹1,499 onwards)</option>
+                                        <option value="Commercial - Quick Repairs & Fixtures (₹349 onwards)">Commercial: Quick Repairs &amp; Fixtures (₹349 onwards)</option>
+                                        <option value="Commercial - Retail & Signage Lighting (₹499 onwards)">Commercial: Retail &amp; Signage Lighting (₹499 onwards)</option>
+                                        <option value="Commercial - Workstation & IT Power (₹699 onwards)">Commercial: Workstation &amp; IT Power (₹699 onwards)</option>
+                                        <option value="Commercial - Preventive Maintenance & Fit-Outs (₹799 onwards)">Commercial: Maintenance &amp; Fit-Outs (₹799 onwards)</option>
+                                        <option value="Commercial - UPS & DG Changeover (₹899 onwards)">Commercial: UPS &amp; DG Changeover (₹899 onwards)</option>
+                                        <option value="Commercial - Three-Phase Panels & Load (₹999 onwards)">Commercial: Three-Phase Panels &amp; Load (₹999 onwards)</option>
                                     </select>
                                 </div>
                                 <div class="form-group">
-                                    <label for="bookingOption">Booking Option *</label>
-                                    <select id="bookingOption" required>
-                                        <option value="1-Day Advance Booking — Daytime (₹200 Base)">1-Day Advance Booking — Daytime (₹200 Base)</option>
-                                        <option value="1-Day Advance Booking — Late-Night (₹800–₹2,000)">1-Day Advance Booking — Late-Night (₹800–₹2,000)</option>
-                                    </select>
+                                    <label for="bookingDate">Preferred Visit Date (Min. 1 Day Advance) *</label>
+                                    <input type="date" id="bookingDate" required>
+                                    <span class="form-hint">Earliest selectable date is tomorrow.</span>
                                 </div>
-                            </div>
-
-                            <div class="form-group">
-                                <label for="bookingDate">Preferred Visit Date (Min. 1 Day in Advance) *</label>
-                                <input type="date" id="bookingDate" required>
-                                <span class="form-hint">Automatically set to tomorrow or later to honor 1-day advance booking.</span>
                             </div>
 
                             <div class="form-group">
                                 <label for="workDetails">Describe Your Electrical Requirement *</label>
-                                <textarea id="workDetails" rows="3" placeholder="Briefly describe the installation, repair, or inspection needed..." required></textarea>
+                                <textarea id="workDetails" rows="3" placeholder="Briefly describe the installation, repair, or maintenance needed..." required></textarea>
                             </div>
 
                             <label class="advance-booking-box">
                                 <input type="checkbox" id="confirmAdvance" required>
-                                <span>I confirm my location is in <strong>Safdarjung, Delhi (110029)</strong> and I agree to the <strong>1-day advance booking</strong> option and pricing terms (₹200 base / ₹800–₹2,000 late-night).</span>
+                                <span>I confirm my location is in <strong>Safdarjung, New Delhi (110029)</strong> and I agree to the <strong>1-day advance booking</strong> policy and transparent tier pricing (₹349 onwards).</span>
                             </label>
 
                             <button type="submit" class="btn btn-cta-hero" style="width: 100%;">
@@ -1689,21 +2348,45 @@
         </section>
     </main>
 
+    <!-- ==================== GALLERY LIGHTBOX MODAL ==================== -->
+    <div class="modal-overlay" id="galleryModal" aria-hidden="true" role="dialog" aria-labelledby="modalTitle">
+        <div class="modal-card">
+            <div class="modal-visual" id="modalVisual">
+                <button type="button" class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+                <div id="modalIcon"></div>
+                <span id="modalLocTag" style="font-size:0.85rem; font-weight:700; color:#E2E8F0;"></span>
+            </div>
+            <div class="modal-body">
+                <span class="modal-tag" id="modalCategory"></span>
+                <h3 id="modalTitle"></h3>
+                <p id="modalDesc"></p>
+                <div class="modal-footer">
+                    <div class="modal-nav">
+                        <button type="button" id="modalPrev">&larr; Prev</button>
+                        <button type="button" id="modalNext">Next &rarr;</button>
+                    </div>
+                    <a href="#booking" class="btn btn-primary" id="modalBookSimilar" style="padding: 10px 18px; font-size: 0.88rem;">Book Similar Service</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <!-- ==================== FOOTER ==================== -->
     <footer>
         <div class="container">
             <div class="footer-top">
                 <div class="footer-brand">Mannat Electrician</div>
                 <div class="footer-links">
-                    <a href="#services">Services</a>
-                    <a href="#pricing">Pricing</a>
+                    <a href="#residential">Residential</a>
+                    <a href="#commercial">Commercial</a>
+                    <a href="#pricing">Pricing (₹349+)</a>
                     <a href="#service-area">Safdarjung (110029)</a>
                     <a href="#owner">Owner: Gurbhej Singh</a>
                     <a href="tel:8505927224">Call: 8505927224</a>
                 </div>
             </div>
             <div class="footer-bottom">
-                &copy; <span id="year"></span> Mannat Electrician (Owner: Gurbhej Singh). Exclusively serving Safdarjung, Delhi (PIN Code: 110029). All rights reserved.
+                &copy; <span id="year"></span> Mannat Electrician (Owner: Gurbhej Singh). Exclusively serving Safdarjung, New Delhi (PIN Code: 110029). All rights reserved.
             </div>
         </div>
     </footer>
@@ -1746,21 +2429,180 @@
                 const val = pinInput.value.trim().toLowerCase();
                 if (!val) return;
 
-                if (val.includes('110029') || val.includes('safdarjung')) {
+                if (val.includes('110029') || val.includes('safdarjung') || val.includes('sda')) {
                     pinResult.className = 'pin-result valid';
                     pinResult.innerHTML = `
-                        ✅ <strong>Confirmed!</strong> "${escapeHtml(pinInput.value.trim())}" is within our exclusive service zone in <strong>Safdarjung, Delhi (110029)</strong>.
-                        <br><a href="#booking" style="text-decoration:underline; font-weight:800;">Proceed to 1-Day Advance Booking &rarr;</a>
+                        ✅ <strong>Confirmed!</strong> "${escapeHtml(pinInput.value.trim())}" is within our exclusive service zone in <strong>Safdarjung, New Delhi (110029)</strong>.
+                        <br><a href="#booking" style="text-decoration:underline; font-weight:800;">Proceed to 1-Day Advance Booking (₹349 onwards) &rarr;</a>
                     `;
                 } else {
                     pinResult.className = 'pin-result invalid';
                     pinResult.innerHTML = `
-                        ❌ Sorry, services are available <strong>exclusively in Safdarjung, Delhi (PIN code 110029)</strong>. "${escapeHtml(pinInput.value.trim())}" is outside our service zone.
+                        ❌ Sorry, services are available <strong>exclusively in Safdarjung, New Delhi (PIN code 110029)</strong>. "${escapeHtml(pinInput.value.trim())}" is outside our service zone.
                     `;
                 }
             });
 
-            // 5. Enforce 1-Day Advance Booking Date Minimum (Tomorrow)
+            // 5. Service Tier Quick-Select Buttons
+            const serviceSelect = document.getElementById('serviceType');
+            document.querySelectorAll('.tier-book-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const targetService = btn.getAttribute('data-select-service');
+                    if (targetService) {
+                        serviceSelect.value = targetService;
+                    }
+                });
+            });
+
+            // 6. Interactive Accordions under Residential & Commercial
+            document.querySelectorAll('.accordion-trigger').forEach(trigger => {
+                trigger.addEventListener('click', () => {
+                    const isExpanded = trigger.getAttribute('aria-expanded') === 'true';
+                    const content = trigger.nextElementSibling;
+                    const parentList = trigger.closest('.accordion-list');
+
+                    // Close sibling items in the same accordion list for clean UX
+                    parentList.querySelectorAll('.accordion-trigger').forEach(otherBtn => {
+                        otherBtn.setAttribute('aria-expanded', 'false');
+                        otherBtn.nextElementSibling.classList.remove('open');
+                    });
+
+                    if (!isExpanded) {
+                        trigger.setAttribute('aria-expanded', 'true');
+                        content.classList.add('open');
+                    }
+                });
+            });
+
+            // 7. Interactive Galleries + Lightbox Modal
+            const galleryItemsData = [
+                {
+                    category: 'Residential Work • ₹499 onwards',
+                    title: 'Modular MCB & RCCB Safety Board Upgrade',
+                    location: 'Safdarjung Enclave, New Delhi (110029)',
+                    desc: 'Replaced an outdated fuse box with an 8-way double-door distribution board featuring ISI-certified MCBs and 30mA RCCB shock protection for a 3BHK builder floor.',
+                    serviceValue: 'Residential - MCB & Distribution Boards (₹499 onwards)',
+                    svg: '<svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"></rect><line x1="9" y1="3" x2="9" y2="21"></line><line x1="15" y1="3" x2="15" y2="21"></line></svg>'
+                },
+                {
+                    category: 'Residential Work • ₹349 onwards',
+                    title: 'LED False-Ceiling & Chandelier Installation',
+                    location: 'Safdarjung Development Area (SDA), 110029',
+                    desc: 'Mounted concealed warm-white LED panels, cove strip lighting, and a living room chandelier with dedicated dimmer controls and neat concealed connections.',
+                    serviceValue: 'Residential - Lighting, Fans & Appliances (₹349 onwards)',
+                    svg: '<svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 18h6"></path><path d="M10 22h4"></path><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"></path></svg>'
+                },
+                {
+                    category: 'Residential Work • ₹599 onwards',
+                    title: 'Dual-Battery Inverter & Dedicated Backup Line',
+                    location: 'Safdarjung Residential Block, 110029',
+                    desc: 'Installed a sine-wave dual-battery inverter and separated essential fan, light, and Wi-Fi sockets across three bedrooms for automatic power backup.',
+                    serviceValue: 'Residential - Inverter & Backup Wiring (₹599 onwards)',
+                    svg: '<svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="1" y="6" width="18" height="12" rx="2"></rect><line x1="23" y1="13" x2="23" y2="11"></line><polygon points="11 9 7 13 10 13 9 16 13 12 10 12 11 9"></polygon></svg>'
+                },
+                {
+                    category: 'Commercial Work • ₹999 onwards',
+                    title: 'Three-Phase Distribution Panel for Dental Clinic',
+                    location: 'SDA Commercial Complex, New Delhi (110029)',
+                    desc: 'Balanced 3-phase power across medical chairs, autoclaves, and split ACs with proper earthing verification and clean circuit labeling.',
+                    serviceValue: 'Commercial - Three-Phase Panels & Load (₹999 onwards)',
+                    svg: '<svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="2" width="16" height="20" rx="2"></rect><line x1="8" y1="6" x2="16" y2="6"></line><line x1="8" y1="10" x2="16" y2="10"></line><line x1="8" y1="14" x2="12" y2="14"></line></svg>'
+                },
+                {
+                    category: 'Commercial Work • ₹499 onwards',
+                    title: 'Showroom Track Lights & Outdoor Glow-Sign Timer',
+                    location: 'Safdarjung Commercial Market, 110029',
+                    desc: 'Installed high-CRI retail track spotlights and an automated timer switch for the exterior fascia signboard to save overnight electricity.',
+                    serviceValue: 'Commercial - Retail & Signage Lighting (₹499 onwards)',
+                    svg: '<svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>'
+                },
+                {
+                    category: 'Commercial Work • ₹699 onwards',
+                    title: 'Office Workstation Trunking & UPS Power',
+                    location: 'Safdarjung Enclave Office, 110029',
+                    desc: 'Executed neat PVC wall trunking with dedicated raw-power and online-UPS sockets for 14 office workstations and a networking rack.',
+                    serviceValue: 'Commercial - Workstation & IT Power (₹699 onwards)',
+                    svg: '<svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="20" height="14" rx="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>'
+                }
+            ];
+
+            const galleryModal = document.getElementById('galleryModal');
+            const modalClose = document.getElementById('modalClose');
+            const modalPrev = document.getElementById('modalPrev');
+            const modalNext = document.getElementById('modalNext');
+            const modalBookSimilar = document.getElementById('modalBookSimilar');
+            let currentGalleryIndex = 0;
+
+            function openGalleryModal(index) {
+                currentGalleryIndex = (index + galleryItemsData.length) % galleryItemsData.length;
+                const item = galleryItemsData[currentGalleryIndex];
+
+                document.getElementById('modalIcon').innerHTML = item.svg;
+                document.getElementById('modalLocTag').textContent = item.location;
+                document.getElementById('modalCategory').textContent = item.category;
+                document.getElementById('modalTitle').textContent = item.title;
+                document.getElementById('modalDesc').textContent = item.desc;
+
+                galleryModal.classList.add('open');
+                galleryModal.setAttribute('aria-hidden', 'false');
+            }
+
+            function closeGalleryModal() {
+                galleryModal.classList.remove('open');
+                galleryModal.setAttribute('aria-hidden', 'true');
+            }
+
+            document.querySelectorAll('.gallery-item').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const idx = parseInt(btn.getAttribute('data-gallery-index'), 10);
+                    openGalleryModal(idx);
+                });
+            });
+
+            modalClose.addEventListener('click', closeGalleryModal);
+            modalPrev.addEventListener('click', () => openGalleryModal(currentGalleryIndex - 1));
+            modalNext.addEventListener('click', () => openGalleryModal(currentGalleryIndex + 1));
+
+            galleryModal.addEventListener('click', (e) => {
+                if (e.target === galleryModal) closeGalleryModal();
+            });
+
+            document.addEventListener('keydown', (e) => {
+                if (!galleryModal.classList.contains('open')) return;
+                if (e.key === 'Escape') closeGalleryModal();
+                if (e.key === 'ArrowLeft') openGalleryModal(currentGalleryIndex - 1);
+                if (e.key === 'ArrowRight') openGalleryModal(currentGalleryIndex + 1);
+            });
+
+            modalBookSimilar.addEventListener('click', () => {
+                const item = galleryItemsData[currentGalleryIndex];
+                serviceSelect.value = item.serviceValue;
+                closeGalleryModal();
+            });
+
+            // 8. Interactive Safdarjung Tags
+            const safdarjungTags = document.querySelectorAll('.safdarjung-tag');
+            const areaStatusText = document.getElementById('areaStatusText');
+            const areaBookBtn = document.getElementById('areaBookBtn');
+            const custAddressInput = document.getElementById('custAddress');
+            let selectedBlock = 'Safdarjung Enclave (110029)';
+
+            safdarjungTags.forEach(tag => {
+                tag.addEventListener('click', () => {
+                    safdarjungTags.forEach(t => t.classList.remove('active'));
+                    tag.classList.add('active');
+                    selectedBlock = tag.getAttribute('data-block');
+                    areaStatusText.innerHTML = `Selected Zone: <strong style="color:#FBBF24;">${escapeHtml(selectedBlock)}</strong> — Active 1-day advance coverage.`;
+                });
+            });
+
+            areaBookBtn.addEventListener('click', () => {
+                if (!custAddressInput.value.trim()) {
+                    custAddressInput.value = selectedBlock.replace(' (110029)', '');
+                }
+            });
+
+            // 9. Enforce 1-Day Advance Booking Date Minimum (Tomorrow)
             const bookingDateInput = document.getElementById('bookingDate');
             const tomorrow = new Date();
             tomorrow.setDate(tomorrow.getDate() + 1);
@@ -1769,7 +2611,7 @@
             bookingDateInput.setAttribute('min', minDateStr);
             bookingDateInput.value = minDateStr;
 
-            // 6. Booking Form Validation & Submission
+            // 10. Booking Form Validation & Submission
             const bookingForm = document.getElementById('bookingForm');
             const formFeedback = document.getElementById('formFeedback');
 
@@ -1778,10 +2620,9 @@
 
                 const name = document.getElementById('custName').value.trim();
                 const phone = document.getElementById('custPhone').value.trim();
-                const address = document.getElementById('custAddress').value.trim();
+                const address = custAddressInput.value.trim();
                 const pin = document.getElementById('custPin').value.trim();
-                const serviceType = document.getElementById('serviceType').value;
-                const bookingOption = document.getElementById('bookingOption').value;
+                const serviceType = serviceSelect.value;
                 const selectedDate = bookingDateInput.value;
                 const workDetails = document.getElementById('workDetails').value.trim();
                 const confirmed = document.getElementById('confirmAdvance').checked;
@@ -1791,20 +2632,17 @@
                     return;
                 }
 
-                // Validate mobile number
                 const cleanPhone = phone.replace(/[\s\-+]/g, '');
                 if (!/^(\+?91)?[6-9]\d{9}$/.test(cleanPhone) && !/^\d{10}$/.test(cleanPhone)) {
                     showFeedback('Please enter a valid 10-digit mobile number.', 'error');
                     return;
                 }
 
-                // Enforce exclusive PIN code 110029
                 if (pin !== '110029') {
-                    showFeedback('We serve exclusively in Safdarjung, Delhi (PIN code 110029). Please enter 110029 if your address is in Safdarjung.', 'error');
+                    showFeedback('We serve exclusively in Safdarjung, New Delhi (PIN code 110029). Please enter 110029 if your address is in Safdarjung.', 'error');
                     return;
                 }
 
-                // Enforce 1-day advance booking
                 if (selectedDate < minDateStr) {
                     showFeedback('Bookings require at least 1 day in advance. Please select tomorrow or a later date.', 'error');
                     return;
@@ -1816,7 +2654,7 @@
                 }
 
                 showFeedback(
-                    `Thank you, ${name}! Your ${bookingOption} request for "${serviceType}" at ${address}, Safdarjung (110029) on ${selectedDate} is ready. Call Gurbhej Singh at 8505927224 to finalize.`,
+                    `Thank you, ${name}! Your 1-day advance booking request for "${serviceType}" at ${address}, Safdarjung (110029) on ${selectedDate} is ready. Call Gurbhej Singh at 8505927224 to confirm your slot.`,
                     'success'
                 );
 
